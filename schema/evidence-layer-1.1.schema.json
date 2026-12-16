@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://si-xiang.dev/schema/evidence-layer-1.1.schema.json",
+  "title": "Evidence layer (execution / artifacts / signoff)",
+  "version": "1.1",
+  "type": "object",
+  "required": ["taskId", "contentHash", "layerChain"],
+  "properties": {
+    "taskId": { "type": "string" },
+    "contentHash": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+    "layerChain": {
+      "type": "object",
+      "required": ["sequence", "kind", "previous", "layerTip"],
+      "properties": {
+        "sequence": { "type": "integer", "minimum": 1, "maximum": 3 },
+        "kind": { "enum": ["execution", "artifacts", "signoff"] },
+        "previous": { "type": ["string", "null"] },
+        "layerTip": { "type": "string" },
+        "signature": { "type": ["object", "null"] }
+      }
+    },
+    "git": {
+      "type": ["object", "null"],
+      "properties": {
+        "available": { "type": "boolean" },
+        "commit": { "type": "string" },
+        "dirty": { "type": "boolean" },
+        "statusSha256": { "type": "string" }
+      }
+    }
+  }
+}

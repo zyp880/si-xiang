@@ -1,0 +1,14 @@
+# skills.sh submission draft
+
+- **Status**: not submitted.
+- **Name**: Task Preflight (`si-xiang`)
+- **Tagline**: Decision, execution, artifact and signoff evidence before an agent ships — with an Ed25519-signed delivery bundle.
+- **Category**: developer tools / AI governance
+- **Install**: `npx si-xiang --init`, or copy the package into `.dsh/skills/si-xiang/` or
+  `.claude/skills/si-xiang/` (keep the hidden `.wflow` runtime directory)
+- **License**: Apache-2.0 (free core)
+- **Repository**: (to be filled at publish time)
+- **Demo**: `node bin/preflight.js --delegate examples/task-known.json`
+- **Security**: local-first, no network calls; see `docs/SECURITY.md`.
+
+Do not submit until `docs/RELEASE-GATE.md` checks 6–8 are signed.

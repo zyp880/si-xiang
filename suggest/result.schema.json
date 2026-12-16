@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Task Preflight suggester result (draft only)",
+  "type": "object",
+  "required": ["taskId", "task", "suggested"],
+  "properties": {
+    "taskId": { "type": "string", "pattern": "^[A-Za-z0-9._-]{1,64}$" },
+    "task": { "type": "string", "minLength": 1 },
+    "suggested": {
+      "type": "object",
+      "properties": {
+        "state": { "$ref": "#/$defs/proposalKnown" },
+        "confidence": { "$ref": "#/$defs/proposalConfidence" },
+        "risk": { "$ref": "#/$defs/proposalRisk" }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "proposalKnown": {
+      "type": "object",
+      "required": ["value", "evidence", "grounded"],
+      "properties": {
+        "value": { "enum": ["known", "missing", "uncertain", "unknown"] },
+        "evidence": { "type": "string" },
+        "grounded": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "proposalConfidence": {
+      "type": "object",
+      "required": ["value", "evidence", "grounded"],
+      "properties": {
+        "value": { "enum": ["high", "medium", "low"] },
+        "evidence": { "type": "string" },
+        "grounded": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "proposalRisk": {
+      "type": "object",
+      "required": ["value", "evidence", "grounded"],
+      "properties": {
+        "value": { "enum": ["low", "medium", "high"] },
+        "evidence": { "type": "string" },
+        "grounded": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    }
+  }
+}

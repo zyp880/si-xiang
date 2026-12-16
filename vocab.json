@@ -1,0 +1,69 @@
+{
+  "version": 2,
+  "what": "The single machine mapping source between the internal decision-card fields and the public vocabulary. The terms block is escaped so this file is not a human-readable surface; the readable surfaces are the docs and the rendered card. The *Zh blocks are the Chinese renderings of the public vocabulary.",
+  "state": {
+    "S1": "known",
+    "S2": "missing",
+    "S3": "uncertain",
+    "S4": "unknown"
+  },
+  "stateToInternal": {
+    "known": "S1",
+    "missing": "S2",
+    "uncertain": "S3",
+    "unknown": "S4"
+  },
+  "stateLabel": {
+    "known": "Known",
+    "missing": "Missing materials",
+    "uncertain": "Uncertain",
+    "unknown": "Out of scope"
+  },
+  "stateLabelZh": {
+    "known": "已知",
+    "missing": "缺材料",
+    "uncertain": "不确定",
+    "unknown": "超出边界"
+  },
+  "confidence": ["high", "medium", "low"],
+  "confidenceZh": {
+    "high": "高",
+    "medium": "中",
+    "low": "低"
+  },
+  "approval": {
+    "A0": "none",
+    "A1": "notify",
+    "A2": "single",
+    "A3": "dual"
+  },
+  "approvalToInternal": {
+    "none": "A0",
+    "notify": "A1",
+    "single": "A2",
+    "dual": "A3"
+  },
+  "approvalZh": {
+    "none": "无",
+    "notify": "知会",
+    "single": "单人",
+    "dual": "双人"
+  },
+  "riskToBlastRadius": {
+    "low": 0,
+    "medium": 1,
+    "high": 2
+  },
+  "terms": {
+    "\u56db\u8c61": "state classification",
+    "\u7075\u5883": "the framework",
+    "\u9020\u7269\u4e3b": "project owner",
+    "\u795e\u6027\u95e8\u7981": "completion gate",
+    "\u5143\u6838": "system core",
+    "\u6280\u5883": "skill evolution",
+    "\u7075\u4e66\u9601": "knowledge graph",
+    "\u94c1\u5f8b\u0036": "rule 6",
+    "\u8d1f\u65f6\u95f4\u56de\u6eaf": "tests-first",
+    "\u6e05\u98ce\u7ec6\u96e8": "the project owner"
+  }
+}

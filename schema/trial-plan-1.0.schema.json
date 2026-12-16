@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://si-xiang.dev/schema/trial-plan-1.0.schema.json",
+  "title": "Design-partner trial plan",
+  "version": "1.0",
+  "type": "object",
+  "required": ["planVersion", "partnerId", "partnerName", "contact", "taskId", "scenario", "startBy", "endBy", "dataBoundary", "successCriteria", "signer"],
+  "additionalProperties": false,
+  "properties": {
+    "planVersion": { "const": "1.0" },
+    "partnerId": { "type": "string", "minLength": 1, "maxLength": 64 },
+    "partnerName": { "type": "string", "minLength": 1 },
+    "contact": { "type": "string", "minLength": 1 },
+    "taskId": { "type": "string", "minLength": 1, "maxLength": 64 },
+    "scenario": { "type": "string", "minLength": 8 },
+    "startBy": { "type": "string", "format": "date" },
+    "endBy": { "type": "string", "format": "date" },
+    "dataBoundary": { "enum": ["no-pii", "anonymized", "other"] },
+    "successCriteria": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "signer": {
+      "type": "object",
+      "required": ["name", "role", "signedAt"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "role": { "type": "string", "minLength": 1 },
+        "signedAt": { "type": "string" }
+      }
+    }
+  }
+}

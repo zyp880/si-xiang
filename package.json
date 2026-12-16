@@ -1,0 +1,52 @@
+{
+  "name": "si-xiang",
+  "version": "1.4.0",
+  "description": "Task Preflight (任务预检) — decision, execution, artifact and signoff evidence with an Ed25519-signed delivery bundle.",
+  "license": "Apache-2.0",
+  "type": "commonjs",
+  "bin": {
+    "task-preflight": "bin/preflight.js",
+    "si-xiang": "bin/preflight.js",
+    "stage-b": "bin/stage-b.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "schema",
+    "stage-b",
+    "ci",
+    "policy.json",
+    "examples",
+    "docs",
+    "directory",
+    "suggest",
+    "test",
+    "scripts",
+    "vocab.json",
+    "SKILL.md",
+    "SKILL.zh.md",
+    "README.md",
+    "README.zh.md",
+    "manifest.json",
+    "DECOUPLING.json",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "test": "node --test --test-isolation=none test/",
+    "seal": "node scripts/seal-manifest.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "task-preflight",
+    "decision-record",
+    "evidence",
+    "attestation",
+    "ed25519",
+    "agent",
+    "skill",
+    "audit"
+  ]
+}

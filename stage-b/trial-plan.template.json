@@ -1,0 +1,20 @@
+{
+  "planVersion": "1.0",
+  "partnerId": "partner-001",
+  "partnerName": "<partner name>",
+  "contact": "<email or ticket>",
+  "taskId": "<partner>-<short-id>",
+  "scenario": "Describe the real task this partner will run (at least one sentence).",
+  "startBy": "2026-01-15",
+  "endBy": "2026-01-29",
+  "dataBoundary": "no-pii",
+  "successCriteria": [
+    "The bundle verifies with --require-signature",
+    "A human signs off the decision"
+  ],
+  "signer": {
+    "name": "<partner signer>",
+    "role": "<role>",
+    "signedAt": "2026-01-15T00:00:00.000Z"
+  }
+}

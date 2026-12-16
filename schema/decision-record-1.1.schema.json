@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://si-xiang.dev/schema/decision-record-1.1.schema.json",
+  "title": "Decision record (legacy 1.1)",
+  "version": "1.1",
+  "type": "object",
+  "required": ["recordVersion", "taskId", "task", "state", "confidence", "risk", "approval", "status", "verification", "worstCase", "contentHash", "revision"],
+  "properties": {
+    "recordVersion": { "const": "1.1" },
+    "taskId": { "type": "string" },
+    "task": { "type": "string" },
+    "state": { "type": "string" },
+    "confidence": { "type": "string" },
+    "risk": { "type": "string" },
+    "approval": { "type": "string" },
+    "status": { "type": "string" },
+    "verification": { "type": "object" },
+    "worstCase": { "type": "string" },
+    "contentHash": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+    "revision": { "type": "integer", "minimum": 1 },
+    "previousHash": { "type": ["string", "null"] }
+  }
+}

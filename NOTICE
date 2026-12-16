@@ -1,0 +1,26 @@
+si-xiang (Task Preflight)
+Copyright 2026 si-xiang contributors
+
+This package is licensed under the Apache License, Version 2.0.
+See LICENSE for the full license text.
+
+Third-party notices
+-------------------
+No third-party source code is bundled. The package uses only the Node.js
+standard library.
+
+Build notes
+-----------
+The hidden .wflow/ directory in this package holds runtime support files that
+are build artifacts produced from the project source tree at packaging time.
+They are distributed under the same Apache License, Version 2.0. Comments are
+stripped or rewritten during packaging; executable code is unchanged. The
+source path, source digest and packaged digest of every generated file are
+recorded in manifest.json (sourceHashes).
+
+lib/adapters/otel.js is reference-only: it shapes trace/eval metadata for a
+harness, imports no OpenTelemetry package, exports nothing over the network and
+writes no record.
+
+No private ledgers (issue trackers, task records), defect databases, scoring
+rules or governance tooling are included in this package.

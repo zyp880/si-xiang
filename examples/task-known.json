@@ -1,0 +1,41 @@
+{
+  "taskId": "example-known",
+  "task": "Triage a new issue before any code changes",
+  "decision": "Triage the issue with the existing checklist before changing code.",
+  "state": "known",
+  "confidence": "high",
+  "risk": "low",
+  "approval": "none",
+  "needsHumanConfirmation": false,
+  "verification": {
+    "command": "node bin/preflight.js --show example-known",
+    "artifact": ".task-preflight/example-known.json"
+  },
+  "worstCase": "If the record cannot be written, stop and ask the task owner.",
+  "assumptions": [
+    "The issue report contains reproduction steps."
+  ],
+  "alternatives": [
+    {
+      "option": "Start coding immediately",
+      "rejectedBecause": "The reproduction steps have not been confirmed."
+    }
+  ],
+  "constraints": [
+    "No production change before triage."
+  ],
+  "evidence": [
+    {
+      "ref": "docs/QUICKSTART.md#the-7-line-card"
+    }
+  ],
+  "unknowns": [],
+  "gates": {
+    "rawSource": "yes",
+    "expertTool": "no",
+    "externalJudge": "no"
+  },
+  "decidedBy": "example-owner",
+  "decidedAt": "2026-12-12T14:00:00+08:00",
+  "reviewBy": "2026-12-19"
+}

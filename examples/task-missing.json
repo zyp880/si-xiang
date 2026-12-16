@@ -1,0 +1,45 @@
+{
+  "taskId": "example-missing",
+  "task": "Add an export button to the incident log",
+  "decision": "Do not start the export button until the incident-log export contract is supplied.",
+  "state": "missing",
+  "confidence": "medium",
+  "risk": "medium",
+  "approval": "single",
+  "needsHumanConfirmation": true,
+  "verification": {
+    "command": "node bin/preflight.js --show example-missing",
+    "artifact": ".task-preflight/example-missing.json"
+  },
+  "worstCase": "If the missing contract is not supplied, do not guess the field names; stop.",
+  "assumptions": [
+    "The export button belongs on the incident-log list page."
+  ],
+  "alternatives": [
+    {
+      "option": "Guess the field names from the UI",
+      "rejectedBecause": "A wrong export contract silently breaks downstream consumers."
+    }
+  ],
+  "constraints": [
+    "The incident-log team owns the export contract."
+  ],
+  "evidence": [
+    {
+      "ref": "docs/QUICKSTART.md#missing-materials"
+    }
+  ],
+  "unknowns": [
+    "The incident-log export contract (field names and pagination) is not supplied"
+  ],
+  "gates": {
+    "rawSource": "yes",
+    "expertTool": "no",
+    "externalJudge": "no"
+  },
+  "decidedBy": "example-owner",
+  "decidedAt": "2026-12-12T14:00:00+08:00",
+  "approvedBy": "example-approver",
+  "approvedAt": "2026-12-12T14:10:00+08:00",
+  "reviewBy": "2026-12-19"
+}

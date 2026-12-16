@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://si-xiang.dev/schema/decision-record-1.2.schema.json",
+  "title": "Decision record 1.2 (approvals)",
+  "version": "1.2",
+  "type": "object",
+  "required": ["recordVersion", "taskId", "task", "state", "confidence", "risk", "approval", "status", "verification", "worstCase", "contentHash", "revision", "approvals"],
+  "properties": {
+    "recordVersion": { "const": "1.2" },
+    "taskId": { "type": "string" },
+    "task": { "type": "string" },
+    "state": { "type": "string" },
+    "confidence": { "type": "string" },
+    "risk": { "type": "string" },
+    "approval": { "type": "string" },
+    "status": { "type": "string" },
+    "verification": { "type": "object" },
+    "worstCase": { "type": "string" },
+    "contentHash": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+    "revision": { "type": "integer", "minimum": 1 },
+    "previousHash": { "type": ["string", "null"] },
+    "approvals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["by", "at"],
+        "properties": {
+          "by": { "type": "string", "minLength": 1 },
+          "at": { "type": "string" },
+          "evidence": { "type": ["string", "null"] },
+          "keyFingerprint": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

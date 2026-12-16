@@ -1,0 +1,14 @@
+{
+  "taskId": "example-out-of-scope",
+  "task": "Infer what the user really wants from an ambiguous request",
+  "decision": "Do not infer unstated intent; ask the user for the missing information.",
+  "state": "unknown",
+  "confidence": "low",
+  "risk": "high",
+  "approval": "none",
+  "outOfScopeReason": "Reading unstated intent is outside this tool's boundary; the tool records what was supplied, it does not infer what was not.",
+  "needsHumanConfirmation": true,
+  "unknowns": [
+    "The user has not stated the target outcome."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "policyVersion": "1.0",
+  "tiers": {
+    "A0": { "approvals": 0, "notify": false },
+    "A1": { "approvals": 0, "notify": true },
+    "A2": { "approvals": 1, "notify": true },
+    "A3": { "approvals": 2, "notify": true }
+  },
+  "dirty": "fail-closed",
+  "retention": 20
+}
