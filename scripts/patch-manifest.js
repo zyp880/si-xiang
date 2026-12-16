@@ -8,10 +8,10 @@ const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'))
 
 m.schemaVersion = '1.3';
 m.version = pkg.version;
-m.displayName = 'Task Preflight';
-m.displayNameZh = '任务预检';
-m.description = 'Task Preflight (任务预检) — decision, execution, artifact and signoff evidence with an Ed25519-signed delivery bundle.';
-m.descriptionZh = '任务预检 —— 决策、执行、产物、签收证据，以及 Ed25519 签名的 delivery bundle。';
+m.displayName = 'Decision Proof Chain';
+m.displayNameZh = '决策凭证链';
+m.description = 'Decision Proof Chain (决策凭证链) — decision, execution, artifact and signoff evidence with an Ed25519-signed delivery bundle.';
+m.descriptionZh = '决策凭证链 —— 决策、执行、产物、签收证据，以及 Ed25519 签名的 delivery bundle。';
 
 m.entrypoint = {
   command: 'node bin/preflight.js',

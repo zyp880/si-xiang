@@ -1,7 +1,7 @@
 # skills.sh submission draft
 
 - **Status**: not submitted.
-- **Name**: Task Preflight (`si-xiang`)
+- **Name**: Decision Proof Chain / 决策凭证链 (`si-xiang`; formerly Task Preflight)
 - **Tagline**: Decision, execution, artifact and signoff evidence before an agent ships — with an Ed25519-signed delivery bundle.
 - **Category**: developer tools / AI governance
 - **Install**: `npx si-xiang --init`, or copy the package into `.dsh/skills/si-xiang/` or

@@ -1,10 +1,10 @@
 ---
 name: si-xiang
-description: "Task Preflight（任务预检）: before an agent acts, record the decision, knowledge state, risk, approval and verification; capture execution, artifact and signoff evidence with an Ed25519-signed delivery bundle."
+description: "Decision Proof Chain（决策凭证链，formerly Task Preflight）: before an agent acts, record the decision, knowledge state, risk, approval and verification; capture execution, artifact and signoff evidence with an Ed25519-signed delivery bundle."
 whenToUse: "Use before code, data, money, or customer-visible changes; or when the task is uncertain or missing materials."
 ---
 
-# Task Preflight / 任务预检
+# Decision Proof Chain / 决策凭证链
 
 > **One sentence**: before the work starts, write down what was decided, what the agent knows and
 > does not know, how bad the worst case is, who approved it, and how someone else can check it.

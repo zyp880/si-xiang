@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Task Preflight suggester result (draft only)",
+  "title": "Decision Proof Chain suggester result (draft only)",
   "type": "object",
   "required": ["taskId", "task", "suggested"],
   "properties": {

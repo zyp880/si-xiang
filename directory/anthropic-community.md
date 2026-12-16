@@ -1,14 +1,14 @@
 # Community directory submission draft
 
 - **Status**: not submitted.
-- **Name**: Task Preflight
+- **Name**: Decision Proof Chain / 决策凭证链 (formerly Task Preflight)
 - **Description**: Before an agent acts, write down what was decided, what is known, missing,
   uncertain or out of scope, the risk, who approved it, and how to verify it. Captures execution,
   artifact and signoff evidence and binds them into an Ed25519-signed delivery bundle.
 - **License**: Apache-2.0
 - **Repository**: (to be filled at publish time)
 - **Security review**: no network calls; local-first; see `docs/SECURITY.md`.
-- **Package entry**: `bin/preflight.js` (also published as `task-preflight`).
+- **Package entry**: `bin/preflight.js` (bins: `decision-proof`; aliases `task-preflight`, `si-xiang`).
 
 Checklist:
 

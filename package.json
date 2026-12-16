@@ -1,10 +1,11 @@
 {
   "name": "si-xiang",
   "version": "1.4.0",
-  "description": "Task Preflight (任务预检) — decision, execution, artifact and signoff evidence with an Ed25519-signed delivery bundle.",
+  "description": "Decision Proof Chain (决策凭证链) — decision, execution, artifact and signoff evidence with an Ed25519-signed delivery bundle.",
   "license": "Apache-2.0",
   "type": "commonjs",
   "bin": {
+    "decision-proof": "bin/preflight.js",
     "task-preflight": "bin/preflight.js",
     "si-xiang": "bin/preflight.js",
     "stage-b": "bin/stage-b.js"
@@ -40,6 +41,8 @@
     "node": ">=18"
   },
   "keywords": [
+    "decision-proof",
+    "decision-proof-chain",
     "task-preflight",
     "decision-record",
     "evidence",

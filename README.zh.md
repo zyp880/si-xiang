@@ -1,4 +1,6 @@
-# 任务预检（Task Preflight）
+# 决策凭证链（Decision Proof Chain）
+
+> 旧称任务预检（Task Preflight）。命令行入口为 `decision-proof`（兼容别名 `task-preflight`、`si-xiang`，同一入口）；包名 `si-xiang` 不变。
 
 > **在 agent 动手之前，把"决定了什么、知道什么、缺什么、最坏情况、谁批准"写下来。**
 > 记录是一份小 JSON，CI、评审和审计可以重新检查。

@@ -2,11 +2,11 @@
   "schemaVersion": "1.1",
   "id": "si-xiang",
   "name": "si-xiang",
-  "displayName": "Task Preflight",
+  "displayName": "Decision Proof Chain",
   "kind": "skill",
   "version": "1.4.0",
   "apiVersion": 1,
-  "description": "Task Preflight (任务预检) — decision, execution, artifact and signoff evidence with an Ed25519-signed delivery bundle.",
+  "description": "Decision Proof Chain (决策凭证链) — decision, execution, artifact and signoff evidence with an Ed25519-signed delivery bundle.",
   "license": "Apache-2.0",
   "product": true,
   "entrypoint": {
@@ -512,8 +512,8 @@
     {
       "path": "bin/preflight.js",
       "sourcePath": "open/si-xiang/bin/preflight.js",
-      "sourceSha256": "7906546c79e38e6570241875441541c2f8dd231b25fcb64b10c3a2e28c454eed",
-      "packagedSha256": "7906546c79e38e6570241875441541c2f8dd231b25fcb64b10c3a2e28c454eed"
+      "sourceSha256": "077074df4a056a8afcf682b99d0695006c785b2e0971a33d047fa4d5422a4dab",
+      "packagedSha256": "077074df4a056a8afcf682b99d0695006c785b2e0971a33d047fa4d5422a4dab"
     },
     {
       "path": "bin/stage-b.js",
@@ -530,14 +530,14 @@
     {
       "path": "directory/anthropic-community.md",
       "sourcePath": "open/si-xiang/directory/anthropic-community.md",
-      "sourceSha256": "eccaa53059b2d645bce2a5e3b7766f57be49905b75359dff0c49170d355c1511",
-      "packagedSha256": "eccaa53059b2d645bce2a5e3b7766f57be49905b75359dff0c49170d355c1511"
+      "sourceSha256": "8a9dc61fa4604708e73c0c8163bea910eca2156f30637db24f98ed6ad82f2dc1",
+      "packagedSha256": "8a9dc61fa4604708e73c0c8163bea910eca2156f30637db24f98ed6ad82f2dc1"
     },
     {
       "path": "directory/skills-sh.md",
       "sourcePath": "open/si-xiang/directory/skills-sh.md",
-      "sourceSha256": "349468e61cccdc280c87fb7b184eab25f1ef10ef0a126747a6983cb3f4f694ab",
-      "packagedSha256": "349468e61cccdc280c87fb7b184eab25f1ef10ef0a126747a6983cb3f4f694ab"
+      "sourceSha256": "8687e3be98eeba0c323f28a33b134a8f2ba18ed25e560c90fe469960c9b1e0cc",
+      "packagedSha256": "8687e3be98eeba0c323f28a33b134a8f2ba18ed25e560c90fe469960c9b1e0cc"
     },
     {
       "path": "docs/BOUNDARY.md",
@@ -698,14 +698,14 @@
     {
       "path": "NOTICE",
       "sourcePath": "open/si-xiang/NOTICE",
-      "sourceSha256": "3fa9750f37a8aba01df46614d3d4be6047a99a74ac0bc6c03791783b8ed2dbdf",
-      "packagedSha256": "3fa9750f37a8aba01df46614d3d4be6047a99a74ac0bc6c03791783b8ed2dbdf"
+      "sourceSha256": "c34e9ccea55bdba29418e75097c00d03ba82f9a496c02fdcf6d3213183d10ed8",
+      "packagedSha256": "c34e9ccea55bdba29418e75097c00d03ba82f9a496c02fdcf6d3213183d10ed8"
     },
     {
       "path": "package.json",
       "sourcePath": "open/si-xiang/package.json",
-      "sourceSha256": "6aa410182ce44606acec5f2833274079e44d0cc254fc2a55df485b41f82a22a0",
-      "packagedSha256": "6aa410182ce44606acec5f2833274079e44d0cc254fc2a55df485b41f82a22a0"
+      "sourceSha256": "727b2178ded146710cfc1d94efb39d8aaac55547727669f1d66560522aa81a3a",
+      "packagedSha256": "727b2178ded146710cfc1d94efb39d8aaac55547727669f1d66560522aa81a3a"
     },
     {
       "path": "policy.json",
@@ -716,14 +716,14 @@
     {
       "path": "README.md",
       "sourcePath": "open/si-xiang/README.md",
-      "sourceSha256": "d151f34cad54c2e9462c2b19de55c00166f2b85d5189a74102078d1bbe9639fd",
-      "packagedSha256": "d151f34cad54c2e9462c2b19de55c00166f2b85d5189a74102078d1bbe9639fd"
+      "sourceSha256": "11d11ba6d28674a6d7f11094232c4ef026816a6eb241a696ab0a28ba97e02f42",
+      "packagedSha256": "11d11ba6d28674a6d7f11094232c4ef026816a6eb241a696ab0a28ba97e02f42"
     },
     {
       "path": "README.zh.md",
       "sourcePath": "open/si-xiang/README.zh.md",
-      "sourceSha256": "9f4c84239b88c05d223dd7cfc89069d754013714de84a1ab37332c0b04ae346b",
-      "packagedSha256": "9f4c84239b88c05d223dd7cfc89069d754013714de84a1ab37332c0b04ae346b"
+      "sourceSha256": "ce43c032667dddcb53b43910bcaf6369158405c367b669639dfbb7aea74cb269",
+      "packagedSha256": "ce43c032667dddcb53b43910bcaf6369158405c367b669639dfbb7aea74cb269"
     },
     {
       "path": "schema/decision-record-1.1.schema.json",
@@ -764,8 +764,8 @@
     {
       "path": "scripts/patch-manifest.js",
       "sourcePath": "open/si-xiang/scripts/patch-manifest.js",
-      "sourceSha256": "f40f710bde180319cd0da2e7fddbfc2a3bcd09fd0ca2ce6adc9d67c0857d7adf",
-      "packagedSha256": "f40f710bde180319cd0da2e7fddbfc2a3bcd09fd0ca2ce6adc9d67c0857d7adf"
+      "sourceSha256": "77709e8b17bc0f411db5ec5afce03ba28705c1744f1428e0ce05749810c3260b",
+      "packagedSha256": "77709e8b17bc0f411db5ec5afce03ba28705c1744f1428e0ce05749810c3260b"
     },
     {
       "path": "scripts/seal-manifest.js",
@@ -782,14 +782,14 @@
     {
       "path": "SKILL.md",
       "sourcePath": "open/si-xiang/SKILL.md",
-      "sourceSha256": "134eb5a72f39518967c0cf25216e5ae0909750075deac3e0b1e27d6c00b4fd44",
-      "packagedSha256": "134eb5a72f39518967c0cf25216e5ae0909750075deac3e0b1e27d6c00b4fd44"
+      "sourceSha256": "d75c9395cf53a56c49a65f00bf2250f15235dd5b51cc7abd830d62e16fbd5829",
+      "packagedSha256": "d75c9395cf53a56c49a65f00bf2250f15235dd5b51cc7abd830d62e16fbd5829"
     },
     {
       "path": "SKILL.zh.md",
       "sourcePath": "open/si-xiang/SKILL.zh.md",
-      "sourceSha256": "083ae09d89a2c84455a5138865a265bec3f232a627d7c33c7ba5183223463bb2",
-      "packagedSha256": "083ae09d89a2c84455a5138865a265bec3f232a627d7c33c7ba5183223463bb2"
+      "sourceSha256": "25d42d1bef7ff976324e2379a7dd01e466e8223dc1960ac9366a4adc7e659c22",
+      "packagedSha256": "25d42d1bef7ff976324e2379a7dd01e466e8223dc1960ac9366a4adc7e659c22"
     },
     {
       "path": "stage-b/ONBOARDING.md",
@@ -848,8 +848,8 @@
     {
       "path": "suggest/result.schema.json",
       "sourcePath": "open/si-xiang/suggest/result.schema.json",
-      "sourceSha256": "0083d1c499535e91dadcc21976ffc55f71c56b4c0a1ba6828e6fb3abfe6ee62d",
-      "packagedSha256": "0083d1c499535e91dadcc21976ffc55f71c56b4c0a1ba6828e6fb3abfe6ee62d"
+      "sourceSha256": "3a92e76a8f1945c3e6d61658c526c8e32eb3e9ad926b34da0241ab6de611a69d",
+      "packagedSha256": "3a92e76a8f1945c3e6d61658c526c8e32eb3e9ad926b34da0241ab6de611a69d"
     },
     {
       "path": "test/clean-env-probe.js",

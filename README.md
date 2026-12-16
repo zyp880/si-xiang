@@ -1,4 +1,7 @@
-# Task Preflight / 任务预检
+# Decision Proof Chain / 决策凭证链
+
+> Formerly published as Task Preflight. The CLI is available as `decision-proof` (aliases:
+> `task-preflight`, `si-xiang` — same entrypoint); package name `si-xiang` is unchanged.
 
 > **Before an agent acts, write down what was decided, what it knows, what it is missing, how risky
 > the change is, and who approved it.**

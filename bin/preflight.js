@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 'use strict';
-// Task Preflight / 任务预检 — decision record, execution evidence, artifact evidence,
+// Decision Proof Chain / 决策凭证链 — decision record, execution evidence, artifact evidence,
 // signoff evidence and a signed delivery bundle.
 
 const fs = require('fs');
@@ -13,33 +13,34 @@ const S = require('../lib/schema.js');
 const SB = require('../lib/stage-b.js');
 const pkg = require('../package.json');
 
-const HELP = 'Task Preflight / 任务预检 — decision + execution + artifacts + signoff\n' +
+const HELP = 'Decision Proof Chain / 决策凭证链 — decision + execution + artifacts + signoff\n' +
 '\n' +
 'Usage:\n' +
-'  task-preflight --init [--out <file>] [--lang en|zh]\n' +
-'  task-preflight --delegate <record.json> [--root <dir>] [--dry-run] [--lang en|zh]\n' +
-'  task-preflight --show <taskId> [--root <dir>] [--json] [--lang en|zh]\n' +
-'  task-preflight --render <card.json> [--lang en|zh]\n' +
-'  task-preflight --reconcile <taskId> [--root <dir>] [--json] [--lang en|zh]\n' +
-'  task-preflight --exec <taskId> [--keep-logs] [--model <name>] [--prompt-file <path>] [--trace-id <id>] [--eval-id <id>]\n' +
-'  task-preflight --artifacts <taskId> [--add <path>]...\n' +
-'  task-preflight --signoff <taskId> --by <name> [--role <role>] [--comment <text>] [--key <pem>] [--evidence <ref>]...\n' +
-'  task-preflight --bundle <taskId>\n' +
-'  task-preflight --check --bundle <taskId> [--trusted-signers <json>] [--require-signature] [--allow-untrusted] [--allow-expired] [--allow-failed]\n' +
-'  task-preflight --verify-bundle <taskId> [--trusted-signers <json>] [--require-signature] [--allow-untrusted] [--allow-expired] [--allow-failed]\n' +
-'  task-preflight --sign-bundle <taskId> --key <pem>\n' +
-'  task-preflight --generate-key <path> [--force]\n' +
-'  task-preflight --check [--task <taskId>] [--window <id>] [--run] [--allow-expired] [--json]\n' +
-'  task-preflight --approve <taskId> --by <name> [--evidence <ref>] [--key <pem>] [--root <dir>]\n' +
-'  task-preflight --reject <taskId> --by <name> --reason <text> [--root <dir>]\n' +
-'  task-preflight --draft <suggested.json> --out <draft.json>\n' +
-'  task-preflight --confirm <draft.json> --set key=value [--by <name>] [--out <file>]\n' +
-'  task-preflight --migrate <taskId> [--root <dir>]\n' +
-'  task-preflight --prune <taskId> [--keep <n>] [--dry-run]\n' +
-'  task-preflight --chain-tip <taskId> [--root <dir>]\n' +
-'  task-preflight --stage-b <readiness|issue-pack|verify-trial|report> [options]\n' +
-'  task-preflight --version\n' +
-'  task-preflight --help [--lang en|zh]\n' +
+'  (the CLI is also available as task-preflight and si-xiang — same entrypoint)\n' +
+'  decision-proof --init [--out <file>] [--lang en|zh]\n' +
+'  decision-proof --delegate <record.json> [--root <dir>] [--dry-run] [--lang en|zh]\n' +
+'  decision-proof --show <taskId> [--root <dir>] [--json] [--lang en|zh]\n' +
+'  decision-proof --render <card.json> [--lang en|zh]\n' +
+'  decision-proof --reconcile <taskId> [--root <dir>] [--json] [--lang en|zh]\n' +
+'  decision-proof --exec <taskId> [--keep-logs] [--model <name>] [--prompt-file <path>] [--trace-id <id>] [--eval-id <id>]\n' +
+'  decision-proof --artifacts <taskId> [--add <path>]...\n' +
+'  decision-proof --signoff <taskId> --by <name> [--role <role>] [--comment <text>] [--key <pem>] [--evidence <ref>]...\n' +
+'  decision-proof --bundle <taskId>\n' +
+'  decision-proof --check --bundle <taskId> [--trusted-signers <json>] [--require-signature] [--allow-untrusted] [--allow-expired] [--allow-failed]\n' +
+'  decision-proof --verify-bundle <taskId> [--trusted-signers <json>] [--require-signature] [--allow-untrusted] [--allow-expired] [--allow-failed]\n' +
+'  decision-proof --sign-bundle <taskId> --key <pem>\n' +
+'  decision-proof --generate-key <path> [--force]\n' +
+'  decision-proof --check [--task <taskId>] [--window <id>] [--run] [--allow-expired] [--json]\n' +
+'  decision-proof --approve <taskId> --by <name> [--evidence <ref>] [--key <pem>] [--root <dir>]\n' +
+'  decision-proof --reject <taskId> --by <name> --reason <text> [--root <dir>]\n' +
+'  decision-proof --draft <suggested.json> --out <draft.json>\n' +
+'  decision-proof --confirm <draft.json> --set key=value [--by <name>] [--out <file>]\n' +
+'  decision-proof --migrate <taskId> [--root <dir>]\n' +
+'  decision-proof --prune <taskId> [--keep <n>] [--dry-run]\n' +
+'  decision-proof --chain-tip <taskId> [--root <dir>]\n' +
+'  decision-proof --stage-b <readiness|issue-pack|verify-trial|report> [options]\n' +
+'  decision-proof --version\n' +
+'  decision-proof --help [--lang en|zh]\n' +
 '\n' +
 'Options:\n' +
 '  --root <dir>          store/read records under <dir> (default: current directory)\n' +
@@ -93,33 +94,34 @@ const HELP = 'Task Preflight / 任务预检 — decision + execution + artifacts
 'Boundary: this is an assistive evidence tool, not a legal or compliance opinion.\n' +
 'A hash detects edits; a signature proves a key holder signed; neither proves identity by itself.\n';
 
-const HELP_ZH = '任务预检（Task Preflight）— 决策 + 执行 + 产物 + 签收证据\n' +
+const HELP_ZH = '决策凭证链（Decision Proof Chain）— 决策 + 执行 + 产物 + 签收证据\n' +
 '\n' +
 '用法：\n' +
-'  task-preflight --init [--out <文件>] [--lang en|zh]\n' +
-'  task-preflight --delegate <记录.json> [--root <目录>] [--dry-run] [--lang en|zh]\n' +
-'  task-preflight --show <taskId> [--root <目录>] [--json] [--lang en|zh]\n' +
-'  task-preflight --render <卡片.json> [--lang en|zh]\n' +
-'  task-preflight --reconcile <taskId> [--root <目录>] [--json] [--lang en|zh]\n' +
-'  task-preflight --exec <taskId> [--keep-logs] [--model <名称>] [--prompt-file <路径>] [--trace-id <id>] [--eval-id <id>]\n' +
-'  task-preflight --artifacts <taskId> [--add <路径>]...\n' +
-'  task-preflight --signoff <taskId> --by <人名> [--role <角色>] [--comment <说明>] [--key <pem>] [--evidence <指针>]...\n' +
-'  task-preflight --bundle <taskId>\n' +
-'  task-preflight --check --bundle <taskId> [--trusted-signers <json>] [--require-signature] [--allow-untrusted] [--allow-expired] [--allow-failed]\n' +
-'  task-preflight --verify-bundle <taskId> [--trusted-signers <json>] [--require-signature] [--allow-untrusted] [--allow-expired] [--allow-failed]\n' +
-'  task-preflight --sign-bundle <taskId> --key <pem>\n' +
-'  task-preflight --generate-key <路径> [--force]\n' +
-'  task-preflight --check [--task <taskId>] [--window <批次>] [--run] [--allow-expired] [--json]\n' +
-'  task-preflight --approve <taskId> --by <人名> [--evidence <指针>] [--key <pem>] [--root <目录>]\n' +
-'  task-preflight --reject <taskId> --by <人名> --reason <理由> [--root <目录>]\n' +
-'  task-preflight --draft <建议.json> --out <草稿.json>\n' +
-'  task-preflight --confirm <草稿.json> --set key=value [--by <人名>] [--out <文件>]\n' +
-'  task-preflight --migrate <taskId> [--root <目录>]\n' +
-'  task-preflight --prune <taskId> [--keep <n>] [--dry-run]\n' +
-'  task-preflight --chain-tip <taskId> [--root <目录>]\n' +
-'  task-preflight --stage-b <readiness|issue-pack|verify-trial|report> [选项]\n' +
-'  task-preflight --version\n' +
-'  task-preflight --help [--lang en|zh]\n' +
+'  （命令行别名：task-preflight、si-xiang —— 同一入口）\n' +
+'  decision-proof --init [--out <文件>] [--lang en|zh]\n' +
+'  decision-proof --delegate <记录.json> [--root <目录>] [--dry-run] [--lang en|zh]\n' +
+'  decision-proof --show <taskId> [--root <目录>] [--json] [--lang en|zh]\n' +
+'  decision-proof --render <卡片.json> [--lang en|zh]\n' +
+'  decision-proof --reconcile <taskId> [--root <目录>] [--json] [--lang en|zh]\n' +
+'  decision-proof --exec <taskId> [--keep-logs] [--model <名称>] [--prompt-file <路径>] [--trace-id <id>] [--eval-id <id>]\n' +
+'  decision-proof --artifacts <taskId> [--add <路径>]...\n' +
+'  decision-proof --signoff <taskId> --by <人名> [--role <角色>] [--comment <说明>] [--key <pem>] [--evidence <指针>]...\n' +
+'  decision-proof --bundle <taskId>\n' +
+'  decision-proof --check --bundle <taskId> [--trusted-signers <json>] [--require-signature] [--allow-untrusted] [--allow-expired] [--allow-failed]\n' +
+'  decision-proof --verify-bundle <taskId> [--trusted-signers <json>] [--require-signature] [--allow-untrusted] [--allow-expired] [--allow-failed]\n' +
+'  decision-proof --sign-bundle <taskId> --key <pem>\n' +
+'  decision-proof --generate-key <路径> [--force]\n' +
+'  decision-proof --check [--task <taskId>] [--window <批次>] [--run] [--allow-expired] [--json]\n' +
+'  decision-proof --approve <taskId> --by <人名> [--evidence <指针>] [--key <pem>] [--root <目录>]\n' +
+'  decision-proof --reject <taskId> --by <人名> --reason <理由> [--root <目录>]\n' +
+'  decision-proof --draft <建议.json> --out <草稿.json>\n' +
+'  decision-proof --confirm <草稿.json> --set key=value [--by <人名>] [--out <文件>]\n' +
+'  decision-proof --migrate <taskId> [--root <目录>]\n' +
+'  decision-proof --prune <taskId> [--keep <n>] [--dry-run]\n' +
+'  decision-proof --chain-tip <taskId> [--root <目录>]\n' +
+'  decision-proof --stage-b <readiness|issue-pack|verify-trial|report> [选项]\n' +
+'  decision-proof --version\n' +
+'  decision-proof --help [--lang en|zh]\n' +
 '\n' +
 '选项：\n' +
 '  --root <目录>          记录写到该目录（默认：当前目录）\n' +
@@ -376,7 +378,7 @@ function main() {
     try {
       fs.mkdirSync(path.dirname(dst), { recursive: true });
       fs.copyFileSync(src, dst);
-      process.stdout.write('wrote ' + dst + '\nnext: task-preflight --delegate ' + dst + '\n');
+      process.stdout.write('wrote ' + dst + '\nnext: decision-proof --delegate ' + dst + '\n');
       return process.exit(0);
     } catch (e) { fail(3, 'write failed: ' + e.message); }
   }
