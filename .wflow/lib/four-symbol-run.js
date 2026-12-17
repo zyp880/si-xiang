@@ -33,7 +33,7 @@ const path = require('path');
 const DEFAULT_ROOT = path.resolve(__dirname, '..', '..');
 
 const USAGE = [
-  '四象技能机器入口（si-xiang · 090277 · 2.0 090294）',
+  '状态分类技能机器入口（si-xiang · 090277 · 2.0 090294）',
   '',
   '用法:',
   '  node .wflow/lib/four-symbol-run.js --delegate <任务文件.json|-> [--profile 1.1|2.0]  # 默认 2.0（D-20）',
@@ -190,7 +190,7 @@ function main() {
     if (has('--json')) process.stdout.write(JSON.stringify({ judged: v, authorized: auth, ok: allPass }, null, 2) + '\n');
     else if (allPass) process.stdout.write(`✅ ${v.reason}｜${auth.reason}\n`);
     else {
-      if (!pass) process.stderr.write(`❌ 四象判定卡未过：${v.reason}\n`);
+      if (!pass) process.stderr.write(`❌ 判定卡未过：${v.reason}\n`);
       if (auth.satisfied !== true) process.stderr.write(`❌ 授权门未过：${auth.reason}\n`);
     }
     process.exit(allPass ? 0 : 2);

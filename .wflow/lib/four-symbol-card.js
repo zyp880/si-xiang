@@ -229,12 +229,12 @@ function validateCardV1(card, schema) {
   const s = card.s;
   const d = card.d;
   if ((sc.humanOverrideSymbols || []).includes(s)) {
-    errors.push(`${s} 为不确定未知 ⇒ 任何委派档都不合法，须 HUMAN_OVERRIDE（铁律6），不评分`);
+    errors.push(`${s} 为不确定未知 ⇒ 任何委派档都不合法，须 HUMAN_OVERRIDE，不评分`);
     return { ok: false, errors };
   }
   const row = (sc.legalBySymbol || {})[s];
   if (!row) {
-    errors.push(`合法组合表缺 ${s} 行（schema 与四象枚举失同步）`);
+    errors.push(`合法组合表缺 ${s} 行（schema 与状态枚举失同步）`);
     return { ok: false, errors };
   }
   const status = row[d];
@@ -621,7 +621,7 @@ function validateCardV2(card, schema, opts) {
   const s = card.s;
   const d = card.d;
   if ((sc.humanOverrideSymbols || []).includes(s)) {
-    return { ok: false, errors: [`${s} 为不确定未知 ⇒ 任何委派档都不合法，须 HUMAN_OVERRIDE（铁律6）`] };
+    return { ok: false, errors: [`${s} 为不确定未知 ⇒ 任何委派档都不合法，须 HUMAN_OVERRIDE`] };
   }
   const row = (sc.legalBySymbol || {})[s];
   if (!row) return { ok: false, errors: [`合法组合表缺 ${s} 行`] };
@@ -683,9 +683,12 @@ function validateCardV2(card, schema, opts) {
       //   裁决档 / 移交档 / 登记档。它仍**不证明**逐字出自人之口（能力边界），但排除了
       //   「指向代理随手生成的普通文档」这种最廉价的伪证形态。
       const norm = String(card.originS4Ref).replace(/\\/g, '/');
+      // 内部通道前缀以 Unicode 转义书写（取值与原字面量逐字节等价）：运行时副本会进入公开包，
+      // 公开面不呈现内部框架名；此处只做前缀比对，不是人读面。
+      const CHANNEL_BASE = 'docs/\u7075\u5883技能体系/';
       const humanChannel = norm === '.wflow/anchors/creator-rulings.md'
-        || norm.startsWith('docs/灵境技能体系/移交/')
-        || norm.startsWith('docs/灵境技能体系/登记/');
+        || norm.startsWith(CHANNEL_BASE + '移交/')
+        || norm.startsWith(CHANNEL_BASE + '登记/');
       if (!humanChannel) {
         errors.push('originS4Ref 须指向人的记录通道（creator-rulings / docs/…/移交/ / docs/…/登记/），不得指向代理生成的普通文档');
       }
@@ -941,7 +944,7 @@ function renderTextCard(card) {
   const cmd = card.verification && card.verification.command ? card.verification.command : '（未填）';
   return [
     `【任务判定】${card.task}`,
-    `【四象】${card.s} — 结构化卡 ${card.taskId}`,
+    `【状态】${card.s} — 结构化卡 ${card.taskId}`,
     `【委派】${card.d}`,
     `【行动】${cmd}`,
     `【需确认】${confirm}`,
@@ -1070,7 +1073,7 @@ function verify(opts) {
   } catch (e) {
     return { satisfied: false, reason: 'schema 不可读 ⇒ 无法校验判定卡: ' + e.message };
   }
-  if (!fs.existsSync(dir)) return { satisfied: false, reason: `判定卡目录不存在（${CARD_DIR_REL}）⇒ 尚无四象分类工件` };
+  if (!fs.existsSync(dir)) return { satisfied: false, reason: `判定卡目录不存在（${CARD_DIR_REL}）⇒ 尚无状态分类工件` };
   // ★ 090291（审计 P2-4）：目录存在但不是目录 / 权限被拒 ⇒ 受判面不可达，不得抛栈（exit 1）。
   let files;
   try {

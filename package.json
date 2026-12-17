@@ -11,6 +11,7 @@
     "stage-b": "bin/stage-b.js"
   },
   "files": [
+    ".wflow",
     "bin",
     "lib",
     "schema",
@@ -34,7 +35,7 @@
     "NOTICE"
   ],
   "scripts": {
-    "test": "node --test --test-isolation=none test/",
+    "test": "node scripts/test.js",
     "seal": "node scripts/seal-manifest.js"
   },
   "engines": {

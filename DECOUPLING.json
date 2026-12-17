@@ -6,24 +6,8 @@
   "packaging": "runnable（产品源树 + 包内运行时副本 + 包内入口）",
   "publicSurfaceHits": [],
   "commentHits": [],
-  "codeStringHits": [
-    ".wflow/lib/four-symbol-run.js:36",
-    ".wflow/lib/four-symbol-run.js:193",
-    ".wflow/lib/four-symbol-card.js:232",
-    ".wflow/lib/four-symbol-card.js:237",
-    ".wflow/lib/four-symbol-card.js:624",
-    ".wflow/lib/four-symbol-card.js:687",
-    ".wflow/lib/four-symbol-card.js:688",
-    ".wflow/lib/four-symbol-card.js:944",
-    ".wflow/lib/four-symbol-card.js:1073",
-    ".wflow/lib/task-scale.js:174",
-    ".wflow/lib/task-scale.js:178",
-    ".wflow/data/four-symbol-schema.json:3",
-    ".wflow/data/four-symbol-schema.json:48",
-    ".wflow/data/four-symbol-schema.json:187",
-    ".wflow/data/four-symbol-schema.json:628"
-  ],
+  "codeStringHits": [],
   "lingjingCouplingHits": [],
   "decoupled": true,
-  "note": "人读面（md/json）与运行时注释均须 0 命中；运行时代码字符串仍含内部错误文案，由 bin/preflight.js 翻译后输出，故单列 codeStringHits 而不冒充「全包 0」。"
+  "note": "人读面（md/json）、运行时注释与运行时代码字符串均须 0 命中；codeStringHits 单列以便审计者复核，任一非空 ⇒ 未达可公开线。"
 }

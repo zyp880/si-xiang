@@ -2,6 +2,8 @@
 
 A package may be published only after all checks pass. The current status is **not submitted**.
 
+Launch channel: this source repository / the skill-pack directory (`skills-pack/si-xiang`). npm publish is not the launch channel; if npm is used later, this same gate applies and check 10 must be re-run on the packed tarball.
+
 | # | Check | Who | Status |
 |:--:|:--|:--|:--|
 | 1 | License is present and correct (Apache-2.0 for the free core) | engineering | ready |
@@ -12,8 +14,8 @@ A package may be published only after all checks pass. The current status is **n
 | 6 | No internal term appears in a human-readable surface | engineering | ready (machine scan) |
 | 7 | A named person signs off the release | **human** | **pending** |
 | 8 | The free/paid boundary is stated | engineering + human | ready |
-| 9 | The test suite passes (npm test) | engineering | ready |
-| 10 | The npm tarball includes .wflow and the CLI runs from the unpacked tarball | engineering | ready |
+| 9 | The test suite passes (npm test → scripts/test.js) | engineering | ready |
+| 10 | The npm tarball includes .wflow and the CLI runs from the unpacked tarball | engineering | ready (packed `files` includes `.wflow`; unpacked CLI smoke exit 0) |
 | 11 | Execution, artifact, signoff and bundle tests pass | engineering | ready |
 | 12 | Ed25519 generate/sign/verify round trip passes | engineering | ready |
 | 13 | No private key or full execution log is packaged | engineering | ready (scan the tarball) |

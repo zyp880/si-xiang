@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "_what": "任务尺度判定模型（SV）· 结构化四象判定卡的 schema（P268 · T1）。工件落 `.wflow/data/four-symbol/<taskId>.json`。",
+  "_what": "任务尺度判定模型（SV）· 结构化状态分类判定卡的 schema（P268 · T1）。工件落 `.wflow/data/four-symbol/<taskId>.json`。",
   "_whyNotInCardDir": "★ 本文件**刻意不放在** `.wflow/data/four-symbol/` 里：`gate-pending-probes.js::probeFourSymbolCards` 的扳机语义是「该目录下 ≥1 个 .json」。schema 若进卡目录，**建 schema 的那一刻扳机就转真** ⇒ `gate-pending-probes.test.js` 的方向律（GENUINELY-BLOCKED ⇒ 扳机须为假）当场判红。卡目录只放卡。",
   "_settledBy": "设计档 §5.3（字段）、§5.2（合法组合表）、§6.1（判定树）；计划档 T1。",
   "currentVersion": "1.1",
@@ -45,7 +45,7 @@
         "S3",
         "S4"
       ],
-      "description": "四象（既有，不改定义）。S4 ⇒ HUMAN_OVERRIDE。"
+      "description": "状态分类（既有，不改定义）。S4 ⇒ HUMAN_OVERRIDE。"
     },
     "d": {
       "type": "enum",
@@ -184,7 +184,7 @@
   "_acceptedVersions": "★ 090294（T7）：双轨期开窗卡的合法版本集合。verify 的「开窗卡须 currentVersion」收紧为「须在 acceptedVersions 内」——1.0 仍被拒（不放宽），2.0 在 T7–T13 试点期合法。默认产出版本仍由 currentVersion 决定（1.1），翻默认另裁。",
   "versions": {
     "2.0": {
-      "_what": "四象 2.0 契约卡（设计 §15.4/§15.5）。本块是唯一机读口径；公共字段经 inherit 引用 1.1 定义，不复制（单一真源）。",
+      "_what": "状态分类 2.0 契约卡（设计 §15.4/§15.5）。本块是唯一机读口径；公共字段经 inherit 引用 1.1 定义，不复制（单一真源）。",
       "inherit": [
         "taskId",
         "task",
@@ -625,7 +625,7 @@
   "humanJudgedRequiredFor": [
     "deltaF"
   ],
-  "_minDelegation": "★ 090277：每个四象的**最低合法档**（设计档 §5.2「S2/S3 不得落 D0」的机器面）。此前硬编码在 task-scale.js::FLOOR ⇒ 与 legalBySymbol 构成**两份真源**：只改组合表时两处会说相反的话且无人报错。现移到 schema（唯一真源），缺该字段 ⇒ delegate 判 INVALID（不猜默认档）。",
+  "_minDelegation": "★ 090277：每个状态分类的**最低合法档**（设计档 §5.2「S2/S3 不得落 D0」的机器面）。此前硬编码在 task-scale.js::FLOOR ⇒ 与 legalBySymbol 构成**两份真源**：只改组合表时两处会说相反的话且无人报错。现移到 schema（唯一真源），缺该字段 ⇒ delegate 判 INVALID（不猜默认档）。",
   "minDelegation": {
     "S1": "D0",
     "S2": "D1",

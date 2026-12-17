@@ -463,6 +463,11 @@
       "kind": "js"
     },
     {
+      "path": "test/p3-package-scripts.test.js",
+      "role": "support",
+      "kind": "js"
+    },
+    {
       "path": "test/preflight.test.js",
       "role": "support",
       "kind": "js"
@@ -477,22 +482,22 @@
     {
       "path": ".wflow/lib/four-symbol-run.js",
       "sourcePath": ".wflow/lib/four-symbol-run.js",
-      "sourceSha256": "211250f63350e80569ac16f12113bb52e6c516f783f7e413f818850e045dbf44",
-      "packagedSha256": "3b53332d79658a2c69978923d62082d05090ab05fd254a435b5eb588f33dda46",
+      "sourceSha256": "d119f25fe7fd01289da09278092904075b5254a44b32a0b0c57b9e97e541c1e8",
+      "packagedSha256": "44e872419a8075f667d0a6f3b3320646f1521b459431968bc158b82f00fdac8d",
       "transform": "comments"
     },
     {
       "path": ".wflow/lib/four-symbol-card.js",
       "sourcePath": ".wflow/lib/four-symbol-card.js",
-      "sourceSha256": "1fdeedccbc45e4e11f38b6e17f74cd1a46e3ca494c20d682e02dc787d5963d6f",
-      "packagedSha256": "07e2808e1c8c665dde2423e4be971cb1430f57afec7be88807abf2bbadbcc636",
+      "sourceSha256": "344e1d85282e60cfb43202b685ff348aeca8ddcc2a58f187b13907b49b1c682f",
+      "packagedSha256": "3c0df4145d15f7ad40817a951bbe2c4e9835de395bf1bc52c029ee1eeac83712",
       "transform": "comments"
     },
     {
       "path": ".wflow/lib/task-scale.js",
       "sourcePath": ".wflow/lib/task-scale.js",
-      "sourceSha256": "15a9a39ea63951982cb4ffc8405c7333a2b58ae83a379cc31fbad1079bee228d",
-      "packagedSha256": "3cda10ebe029855b0565eb98a950f0e57822a094fa68654c8e1f09a89353ce0f",
+      "sourceSha256": "78788826ba6ae4a095ab6af5796df6675f0852f8d698226e26c010c6a7d0340d",
+      "packagedSha256": "29b52e3df386a857ab2c4dbc9295711be8ebfcdaec3dca7a09bfd1cafaaaf962",
       "transform": "comments"
     },
     {
@@ -505,8 +510,8 @@
     {
       "path": ".wflow/data/four-symbol-schema.json",
       "sourcePath": ".wflow/data/four-symbol-schema.json",
-      "sourceSha256": "eea9032ce6f9ab731d3401bc793fb3ea0e07a474f1b39562acbc38c2a3cdb7f9",
-      "packagedSha256": "eea9032ce6f9ab731d3401bc793fb3ea0e07a474f1b39562acbc38c2a3cdb7f9",
+      "sourceSha256": "14008d51066b4e3466755680c602d1b5a13408062b3872f156d449e2ee68f252",
+      "packagedSha256": "14008d51066b4e3466755680c602d1b5a13408062b3872f156d449e2ee68f252",
       "transform": "comments"
     },
     {
@@ -560,8 +565,8 @@
     {
       "path": "docs/RELEASE-GATE.md",
       "sourcePath": "open/si-xiang/docs/RELEASE-GATE.md",
-      "sourceSha256": "a795ea26897cd60fdfb29aa708a3d2be0df45a40ecf73a3045bc8c465845974c",
-      "packagedSha256": "a795ea26897cd60fdfb29aa708a3d2be0df45a40ecf73a3045bc8c465845974c"
+      "sourceSha256": "b138409321a182ec4975780d2b6569a274e1b6d7d8a04257804e4dd1ad7a1dad",
+      "packagedSha256": "b138409321a182ec4975780d2b6569a274e1b6d7d8a04257804e4dd1ad7a1dad"
     },
     {
       "path": "docs/SECURITY.md",
@@ -596,8 +601,8 @@
     {
       "path": "docs/zh/RELEASE-GATE.md",
       "sourcePath": "open/si-xiang/docs/zh/RELEASE-GATE.md",
-      "sourceSha256": "d6933dc2e5c4a49358f6bf096af270957a970bddbaf4b1cd9a735fbbb366e88c",
-      "packagedSha256": "d6933dc2e5c4a49358f6bf096af270957a970bddbaf4b1cd9a735fbbb366e88c"
+      "sourceSha256": "bb507d205149f9e8fecfdd40d321efa57139b2875fb422bbb403dd56a6494fd7",
+      "packagedSha256": "bb507d205149f9e8fecfdd40d321efa57139b2875fb422bbb403dd56a6494fd7"
     },
     {
       "path": "docs/zh/SECURITY.md",
@@ -704,8 +709,8 @@
     {
       "path": "package.json",
       "sourcePath": "open/si-xiang/package.json",
-      "sourceSha256": "727b2178ded146710cfc1d94efb39d8aaac55547727669f1d66560522aa81a3a",
-      "packagedSha256": "727b2178ded146710cfc1d94efb39d8aaac55547727669f1d66560522aa81a3a"
+      "sourceSha256": "8551b274183a8221585055de6e25206a8bc9ed7be695aafa642f239b70696f21",
+      "packagedSha256": "8551b274183a8221585055de6e25206a8bc9ed7be695aafa642f239b70696f21"
     },
     {
       "path": "policy.json",
@@ -978,6 +983,12 @@
       "packagedSha256": "bfaa0c0b2d0a50e6b1f2da894f37b28dbc04b5ea4655cc1854b5730f258e70c3"
     },
     {
+      "path": "test/p3-package-scripts.test.js",
+      "sourcePath": "open/si-xiang/test/p3-package-scripts.test.js",
+      "sourceSha256": "140ff69901b01afb3b0cfb72e6c6548ae9080e9f3c645d380bd6f63f0f30a5e0",
+      "packagedSha256": "140ff69901b01afb3b0cfb72e6c6548ae9080e9f3c645d380bd6f63f0f30a5e0"
+    },
+    {
       "path": "test/preflight.test.js",
       "sourcePath": "open/si-xiang/test/preflight.test.js",
       "sourceSha256": "0107030222cca56a52b745dfffadd101bcbdc4d8c77dafb7395269a54efb6444",
@@ -1005,7 +1016,7 @@
     }
   },
   "invariants": {
-    "noSecondLedger": "Records are written only under --root/.wflow/data/four-symbol/; the package directory is read-only.",
+    "noSecondLedger": "Records are written only under --root/.task-preflight/ and --root/.wflow/data/four-symbol/; the package directory is read-only.",
     "honestBoundary": "Checks record hashes, approval completeness, the local history chain, reviewBy expiry and timing order; it does not prove the approval happened in the real world, and the local chain is not an external transparency log."
   },
   "maintenance": "Runtime files are build artifacts copied from the repository; comments are sanitized, code is byte-identical. Rebuild after changing the source."

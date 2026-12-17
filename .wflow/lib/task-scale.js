@@ -171,11 +171,11 @@ function delegate(task, info, opts) {
 
   // ── 1. state classification：缺失或不可判 ⇒ HUMAN_OVERRIDE（不猜） ─────────────────────────
   if (!info || !SYMBOLS.includes(info.s)) {
-    return { status: 'HUMAN_OVERRIDE', reason: '四象不可判（info 缺失或 s 不在 S1-S4）⇒ 铁律6：不猜，找清风细雨/文档确认' };
+    return { status: 'HUMAN_OVERRIDE', reason: '状态分类不可判（info 缺失或 s 不在 S1-S4）⇒ 不猜，补全信息或找项目负责人/文档确认' };
   }
   const s = info.s;
   if (s === 'S4') {
-    return { status: 'HUMAN_OVERRIDE', reason: 'S4 不确定未知 ⇒ 任何委派档都不合法，须 HUMAN_OVERRIDE（铁律6）' };
+    return { status: 'HUMAN_OVERRIDE', reason: 'S4 不确定未知 ⇒ 任何委派档都不合法，须 HUMAN_OVERRIDE' };
   }
 
   // ── 2. 默认档 + 最低合法档（两者都读 schema） ──────────────────────────────
