@@ -2,7 +2,14 @@
 
 All notable public changes to si-xiang are documented in this file.
 
-## Unreleased
+## v1.4.0 (public release 2026-12-18)
+
+First public release (first public availability date: 2026-12-18; see NOTICE).
+The P1 layer is included: dirty-tree capture is fail-closed, the four evidence
+layers form a verifiable chain with a chain tip, approvals can be key-bound
+(`--trusted-approvers`), policy can tighten approvals, evidence retention and
+`--migrate` are explicit, and a design-partner trial kit (`stage-b`) reports
+READY / BLOCKED_EXTERNAL / NOT_READY.
 
 - Switched the license from Apache-2.0 to the Functional Source License,
   Version 1.1, MIT Future License (FSL-1.1-MIT, SPDX identifier
@@ -20,14 +27,6 @@ All notable public changes to si-xiang are documented in this file.
 - Extended the English and Chinese documentation ([docs/](docs/)) with install,
   upgrading, rollback, uninstall, troubleshooting, supply-chain and threat-model
   pages.
-
-## v1.4.0
-
-- Added the P1 layer: dirty-tree capture is fail-closed, the four evidence
-  layers form a verifiable chain with a chain tip, approvals can be key-bound
-  (`--trusted-approvers`), policy can tighten approvals, evidence retention and
-  `--migrate` are explicit, and a design-partner trial kit (`stage-b`) reports
-  READY / BLOCKED_EXTERNAL / NOT_READY.
 
 ## v1.3.0
 

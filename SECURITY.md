@@ -8,9 +8,10 @@ says otherwise.
 
 ## Reporting a vulnerability
 
-Use GitHub private vulnerability reporting on the canonical repository (Security → Report a
-vulnerability). The canonical repository URL is recorded in [NOTICE](NOTICE) and the repository
-metadata at publish time. Do not disclose an exploitable vulnerability, credential, private
+Use GitHub private vulnerability reporting on the canonical repository
+(https://github.com/zyp880/si-xiang → Security → Report a vulnerability). As a backup, you may
+email 326624494@qq.com. The canonical repository URL is also recorded in [NOTICE](NOTICE). Do
+not disclose an exploitable vulnerability, credential, private
 endpoint, proprietary source, or personal data in a public issue. If private reporting is
 temporarily unavailable, open a public issue containing only a request for a confidential contact;
 do not include sensitive details.

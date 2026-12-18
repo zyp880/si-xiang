@@ -6,7 +6,7 @@ si-xiang (Decision Proof Chain / 决策凭证链; formerly Task Preflight)
 
 Canonical repository
 --------------------
-Recorded at publish time; see docs/RELEASE-GATE.md.
+https://github.com/zyp880/si-xiang
 
 License
 -------
@@ -18,7 +18,7 @@ FSL-1.1-MIT
 
 Copyright holder
 ----------------
-si-xiang contributors
+清风细雨 (qingfengxiyu)
 
 Copyright year
 --------------
@@ -26,7 +26,7 @@ Copyright year
 
 First public availability date for v1.4.0
 -----------------------------------------
-PENDING
+2026-12-18
 
 Future license
 --------------
@@ -37,11 +37,6 @@ version, that version becomes available under the MIT license, as described
 in the "Grant of Future License" section of LICENSE. Each released version
 keeps its own first public availability date; add one line per version to
 this file at release time.
-
-Until the first public release the date line above holds the unresolved
-placeholder value. Record the real date in this file at release time and
-update it in the same change. A distributable release must not contain
-unresolved legal metadata placeholders.
 
 Fair Source
 -----------

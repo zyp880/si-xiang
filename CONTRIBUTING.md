@@ -46,9 +46,19 @@ A pull request should explain:
 - whether the packaged runtime or `manifest.json` must be rebuilt.
 
 Contributors must have the right to submit their work. Accepted contributions are governed by the
-repository license (see [LICENSE](LICENSE)) and the inbound contribution terms published with the
-repository before public release. Maintainers may require sign-off or additional contributor
-documentation before merging.
+repository license (see [LICENSE](LICENSE)) under the same FSL-1.1-MIT terms (inbound terms =
+outbound terms).
+
+## Developer Certificate of Origin (DCO)
+
+Each commit in a pull request must carry a sign-off line:
+
+    Signed-off-by: Your Name <your-email@example.com>
+
+The sign-off certifies the Developer Certificate of Origin: (a) the contribution was created in
+whole or in part by you and you have the right to submit it under the repository license; or
+(b) the contribution is based on previous work covered under the same license and you have the
+right to submit it. Pull requests without a sign-off are not merged.
 
 ## Security reports
 

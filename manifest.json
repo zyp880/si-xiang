@@ -695,20 +695,20 @@
     {
       "path": "CHANGELOG.md",
       "sourcePath": "CHANGELOG.md",
-      "sourceSha256": "7d9e0277ba6360d92b7286168a0f5d62081ef11c82b06919a19302842c3c56bd",
-      "packagedSha256": "7d9e0277ba6360d92b7286168a0f5d62081ef11c82b06919a19302842c3c56bd"
+      "sourceSha256": "600ad4d77f8b880e671d9e0d6e37a2aa104a2ae0304ffc766428ec4b0251ebf9",
+      "packagedSha256": "600ad4d77f8b880e671d9e0d6e37a2aa104a2ae0304ffc766428ec4b0251ebf9"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
       "sourcePath": "CODE_OF_CONDUCT.md",
-      "sourceSha256": "fe9c1a8f3e6c6b02051e737fb810c26b14be6d7291aa3af756865674f9b4ceee",
-      "packagedSha256": "fe9c1a8f3e6c6b02051e737fb810c26b14be6d7291aa3af756865674f9b4ceee"
+      "sourceSha256": "630c4a4a5959374682b7581cbe717f74e41ed1e208ae447efc0858778abf53aa",
+      "packagedSha256": "630c4a4a5959374682b7581cbe717f74e41ed1e208ae447efc0858778abf53aa"
     },
     {
       "path": "CONTRIBUTING.md",
       "sourcePath": "CONTRIBUTING.md",
-      "sourceSha256": "70757fd602636cddd98e0a041d376168e020f99f2d7c0b4ee19ea3f95b091fdd",
-      "packagedSha256": "70757fd602636cddd98e0a041d376168e020f99f2d7c0b4ee19ea3f95b091fdd"
+      "sourceSha256": "a34337cc8e7b7c7ab1be7207573b178482a70c5c003cfc5a58711084c83d75a2",
+      "packagedSha256": "a34337cc8e7b7c7ab1be7207573b178482a70c5c003cfc5a58711084c83d75a2"
     },
     {
       "path": "directory/anthropic-community.md",
@@ -749,8 +749,8 @@
     {
       "path": "docs/RELEASE-GATE.md",
       "sourcePath": "docs/RELEASE-GATE.md",
-      "sourceSha256": "d668f1b96875d93dc85463051226a0ac58ea8553faf5b42862584c44d9a30c0c",
-      "packagedSha256": "d668f1b96875d93dc85463051226a0ac58ea8553faf5b42862584c44d9a30c0c"
+      "sourceSha256": "a89ce01ac76ea42b24dcb5cf8eb5fd58e9973558cb0503abba619df97c0064fe",
+      "packagedSha256": "a89ce01ac76ea42b24dcb5cf8eb5fd58e9973558cb0503abba619df97c0064fe"
     },
     {
       "path": "docs/ROLLBACK.md",
@@ -821,8 +821,8 @@
     {
       "path": "docs/zh/RELEASE-GATE.md",
       "sourcePath": "docs/zh/RELEASE-GATE.md",
-      "sourceSha256": "e44ce45faa70fcbde30f2c3bda1d48530201a3b92e56836d04b66491d68eac23",
-      "packagedSha256": "e44ce45faa70fcbde30f2c3bda1d48530201a3b92e56836d04b66491d68eac23"
+      "sourceSha256": "d5f060472080e8508712d3566dd080814e54cf0c0dcbc8aa80ef7f08d678022c",
+      "packagedSha256": "d5f060472080e8508712d3566dd080814e54cf0c0dcbc8aa80ef7f08d678022c"
     },
     {
       "path": "docs/zh/ROLLBACK.md",
@@ -953,14 +953,14 @@
     {
       "path": "LICENSE",
       "sourcePath": "LICENSE",
-      "sourceSha256": "40eff16307975ad05019c4c897991ea13bbce5503689d554c5b6bd28f918f484",
-      "packagedSha256": "40eff16307975ad05019c4c897991ea13bbce5503689d554c5b6bd28f918f484"
+      "sourceSha256": "59bff1218ac0bd82034a03cfc05b1b23ad9f75b98298afd4f2fd7d916044e015",
+      "packagedSha256": "59bff1218ac0bd82034a03cfc05b1b23ad9f75b98298afd4f2fd7d916044e015"
     },
     {
       "path": "NOTICE",
       "sourcePath": "NOTICE",
-      "sourceSha256": "beed2e6b100e26f8b425a895bee09e768e9d3d8ddbc50218d76b3e9b52b8aa69",
-      "packagedSha256": "beed2e6b100e26f8b425a895bee09e768e9d3d8ddbc50218d76b3e9b52b8aa69"
+      "sourceSha256": "949f8ac0988c43ce9a8bede94d96d10ce20bc16921853566c29cd14fdfb86fc8",
+      "packagedSha256": "949f8ac0988c43ce9a8bede94d96d10ce20bc16921853566c29cd14fdfb86fc8"
     },
     {
       "path": "package.json",
@@ -971,8 +971,8 @@
     {
       "path": "PATENTS",
       "sourcePath": "PATENTS",
-      "sourceSha256": "1e52bf2017b4e731fdadf2579941af5128bdc40c12f7b674d6aacd6081149d3a",
-      "packagedSha256": "1e52bf2017b4e731fdadf2579941af5128bdc40c12f7b674d6aacd6081149d3a"
+      "sourceSha256": "79bf0bdd17c5a9e6ed91b6ea3c741553a157f894ce75dcf6821e023a5d8ce9d3",
+      "packagedSha256": "79bf0bdd17c5a9e6ed91b6ea3c741553a157f894ce75dcf6821e023a5d8ce9d3"
     },
     {
       "path": "policy.json",
@@ -1055,8 +1055,8 @@
     {
       "path": "SECURITY.md",
       "sourcePath": "SECURITY.md",
-      "sourceSha256": "4591fd4dcdbd8e510d3215bc982510baaaa55541f7684f30e2f684fcfa08b056",
-      "packagedSha256": "4591fd4dcdbd8e510d3215bc982510baaaa55541f7684f30e2f684fcfa08b056"
+      "sourceSha256": "1aa18c41ef88de00b91d1f6a7995b727932779c5331c2f3a10c2aad246c9c519",
+      "packagedSha256": "1aa18c41ef88de00b91d1f6a7995b727932779c5331c2f3a10c2aad246c9c519"
     },
     {
       "path": "SKILL.md",
@@ -1277,8 +1277,8 @@
     {
       "path": "TRADEMARKS",
       "sourcePath": "TRADEMARKS",
-      "sourceSha256": "584435a24bb8f9e2b8dc1f11b69c5366f1b4ecc28a4ab10cbf8dd1d1febf505a",
-      "packagedSha256": "584435a24bb8f9e2b8dc1f11b69c5366f1b4ecc28a4ab10cbf8dd1d1febf505a"
+      "sourceSha256": "a9c97576a0346043e06c9db1d6db23f667e37b95b585e51dfdc28bbd57fb568e",
+      "packagedSha256": "a9c97576a0346043e06c9db1d6db23f667e37b95b585e51dfdc28bbd57fb568e"
     },
     {
       "path": "vocab.json",

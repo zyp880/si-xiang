@@ -18,14 +18,14 @@ public representation of the project.
 
 ## Reporting and enforcement
 
-Do not include sensitive conduct reports in a public issue. Before public release, the maintainers
-must publish a monitored confidential conduct-reporting contact and identify at least two
-responders where practicable. Until then, private-evaluation participants should use their
-established private maintainer channel.
+Do not include sensitive conduct reports in a public issue. Report conduct concerns to the
+confidential contact below.
 
-Report contact: set at release time (a monitored confidential inbox)
+Report contact: 326624494@qq.com
 
-Responders: set at release time (at least two named responders, comma-separated)
+Responders: qingfengxiyu (project maintainer), zyp880 (project maintainer)
+
+Note: both responder entries are the same single maintainer on duty (solo-maintainer project).
 
 Maintainers should acknowledge reports, limit access to people needed for review, avoid conflicts
 of interest, preserve relevant evidence, hear affected parties when safe, and select a
