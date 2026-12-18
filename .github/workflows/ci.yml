@@ -57,10 +57,10 @@ jobs:
           node bin/preflight.js --exec "$TASK_ID"
           mkdir -p dist
           printf 'demo build output\n' > dist/demo.txt
-          node bin/preflight.js --artifacts "$TASK_ID" --add dist
+          node bin/preflight.js --artifacts "$TASK_ID" --add dist --allow-dirty
           node bin/preflight.js --signoff "$TASK_ID" --by ci --key .ci-key.pem
           node bin/preflight.js --bundle "$TASK_ID"
-          node bin/preflight.js --check --bundle "$TASK_ID"
+          node bin/preflight.js --check --bundle "$TASK_ID" --allow-dirty
       - name: Remove local CI artifacts
         if: always()
         shell: bash

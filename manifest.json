@@ -665,8 +665,8 @@
     {
       "path": ".github/workflows/ci.yml",
       "sourcePath": ".github/workflows/ci.yml",
-      "sourceSha256": "ab17ab012ff60a06ddecf894b204197e24f39ad185cc8de28d995cc0f2e8a8de",
-      "packagedSha256": "ab17ab012ff60a06ddecf894b204197e24f39ad185cc8de28d995cc0f2e8a8de"
+      "sourceSha256": "92b8e89fe7fbba4bb32256299d994950270759c41fcfd775056d342198756671",
+      "packagedSha256": "92b8e89fe7fbba4bb32256299d994950270759c41fcfd775056d342198756671"
     },
     {
       "path": ".gitignore",
