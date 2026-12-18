@@ -35,5 +35,7 @@
 
 ## Reporting
 
-Open an issue with the affected command, the observed exit code, and a minimal
-reproduction. Do not include secrets or personal data in the report.
+Security reports follow [SECURITY.md](../SECURITY.md): use GitHub private
+vulnerability reporting on the canonical repository, include the affected
+command, the observed exit code and a minimal reproduction, and do not include
+secrets, private keys or personal data.

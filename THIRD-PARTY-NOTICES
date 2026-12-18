@@ -1,0 +1,10 @@
+si-xiang Third-Party Notices
+
+No third-party source code is bundled in this package. The runtime and tests
+use only the Node.js standard library. There are no runtime npm dependencies,
+so there are no third-party license texts to reproduce here.
+
+If a future release adds a third-party component, its license and attribution
+text must be recorded in this file before the release is published. Third-party
+software remains governed by its own license terms; this file does not modify
+those terms.

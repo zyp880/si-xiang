@@ -1,0 +1,65 @@
+# CI workflow for si-xiang.
+#
+# What it proves: the package installs with no external dependencies, the
+# node:test suite passes on a clean runner, and a generated bundle verifies
+# with an explicit trust decision. It does NOT claim compliance certification
+# and it does not upload evidence anywhere.
+#
+# Matrix note: the same job runs on ubuntu, macos and windows. Every shell step
+# uses bash (Git Bash is preinstalled on the windows runners) so the commands
+# stay identical. Actions are pinned by commit SHA.
+#
+# Stage B (`bin/stage-b.js readiness`) is a local design-partner tool that needs
+# a package check script configured by the host environment; it is not run here.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        node: [20]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Unit and evidence tests
+        run: npm test
+      - name: Clean working tree check
+        run: git diff --exit-code
+      - name: Generate a key and sign a demo bundle
+        run: |
+          set -e
+          node bin/preflight.js --generate-key .ci-key.pem
+          node bin/preflight.js --init --out task.json
+          node bin/preflight.js --delegate task.json
+          TASK_ID="$(node -e "process.stdout.write(require('./task.json').taskId)")"
+          node bin/preflight.js --exec "$TASK_ID"
+          node bin/preflight.js --artifacts "$TASK_ID" --add dist
+          node bin/preflight.js --signoff "$TASK_ID" --by ci --key .ci-key.pem
+          node bin/preflight.js --bundle "$TASK_ID"
+          node bin/preflight.js --check --bundle "$TASK_ID"
+      - name: Remove local CI artifacts
+        if: always()
+        shell: bash
+        run: rm -rf .ci-key.pem .ci-key.pem.pub task.json .task-preflight .wflow/data/four-symbol dist

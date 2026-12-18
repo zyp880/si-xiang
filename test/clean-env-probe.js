@@ -1,7 +1,7 @@
 'use strict';
-// 干净环境安装探针（· SP-P0-01）
+// 干净环境安装探针
 //
-// 【它治什么】"包内 40/40 哈希匹配"只证明包自洽；它不证明**把包复制到别处**还能跑。
+// 【它治什么】"包内哈希匹配"只证明包自洽；它不证明**把包复制到别处**还能跑。
 //   本探针把已构建的包复制到临时目录，按用户真实形态跑三件：
 //     ① --help                     → exit 0（入口可执行）
 //     ② --delegate ... --dry-run   → exit 0（包内运行时可达，不落盘）
@@ -9,7 +9,8 @@
 //   另加一条**负控制**：空受判面 --check → exit 2 + "no decision record found"
 //   （空受判面不是"通过"；工具必须如实报失败 —— 否则"三探针绿"就是自欺）。
 //
-// 用法：node open/si-xiang/test/clean-env-probe.js [--pack <包目录>]
+// 用法：node test/clean-env-probe.js [--pack <已构建的包目录>]
+//   不给 --pack 时按本文件所在位置推断：在已安装的包里运行即被测包本身。
 // 退出码：0 全部符合预期 · 2 任一探针不符 · 3 复制/IO 失败
 
 const fs = require('fs');
@@ -17,14 +18,12 @@ const os = require('os');
 const path = require('path');
 const { spawnSync } = require('child_process');
 
-const ROOT = path.resolve(__dirname, '..', '..', '..');
-// 包目录由仓根推出来（不写死含中文的绝对路径 —— 公开产品源码的零术语判据会扫到）。
-const DEFAULT_PACK = path.resolve(ROOT, '..', 'lingjing-open', 'skills-pack', 'si-xiang');
-
 function arg(name) {
   const i = process.argv.indexOf(name);
   return i >= 0 && process.argv[i + 1] ? process.argv[i + 1] : null;
 }
+
+const DEFAULT_PACK = path.resolve(__dirname, '..');
 
 function run(bin, args, cwd) {
   return spawnSync(process.execPath, [bin, ...args], {
@@ -37,8 +36,8 @@ function run(bin, args, cwd) {
 
 function main() {
   const pack = path.resolve(arg('--pack') || DEFAULT_PACK);
-  if (!fs.existsSync(path.join(pack, 'bin', 'preflight.js'))) {
-    console.error('❌ 包不存在或不完整：' + pack + '（先 node scripts/open-pack.js --build-skill si-xiang）');
+  if (!fs.existsSync(path.join(pack, 'bin', 'preflight.js')) || !fs.existsSync(path.join(pack, '.wflow'))) {
+    console.error('❌ 包不存在或不完整：' + pack + '（用 --pack 指向已构建的发布包目录；见 docs/RELEASE-GATE.md）');
     return 3;
   }
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'si-xiang-clean-'));

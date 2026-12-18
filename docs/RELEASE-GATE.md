@@ -6,7 +6,7 @@ Launch channel: this source repository / the skill-pack directory (`skills-pack/
 
 | # | Check | Who | Status |
 |:--:|:--|:--|:--|
-| 1 | License is present and correct (Apache-2.0 for the free core) | engineering | ready |
+| 1 | License is present and correct — `FSL-1.1-MIT` (Functional Source License, v1.1, MIT Future License); LICENSE, NOTICE, package.json and the directory drafts agree | engineering | ready |
 | 2 | Package name is available and matches the entry | engineering | ready (verify at publish time) |
 | 3 | No blocking issue is open | engineering | ready |
 | 4 | Public wording is consistent with this repository's vocabulary | engineering | ready |
@@ -20,7 +20,14 @@ Launch channel: this source repository / the skill-pack directory (`skills-pack/
 | 12 | Ed25519 generate/sign/verify round trip passes | engineering | ready |
 | 13 | No private key or full execution log is packaged | engineering | ready (scan the tarball) |
 | 14 | No private ledger (issue tracker, time log), defect database, scoring rules or governance tooling is packaged | engineering | ready (scan the tarball) |
+| 15 | Legal metadata is complete and has no unresolved placeholder: NOTICE carries product, canonical repository, license, license identifier, copyright holder, copyright year, and one `First public availability date for v<version>: <YYYY-MM-DD>` line per released version; PATENTS, TRADEMARKS and THIRD-PARTY-NOTICES are present; PATENTS and TRADEMARKS carry a "Legal review required" statement | **engineering + human** | **pending** (v1.4.0 date is `PENDING` until publish) |
+| 16 | Community and repository files are present: CODE_OF_CONDUCT.md (with machine-readable `Report contact:` — a monitored confidential email — and `Responders:` — at least two names, comma-separated; filled before public release), CONTRIBUTING.md (contributor rights, inbound terms, license statement), SECURITY.md (private vulnerability reporting route), AGENTS.md, CHANGELOG.md, .gitattributes, .gitignore, .github/workflows/ci.yml (actions pinned by commit SHA), .github/PULL_REQUEST_TEMPLATE.md, .github/dependabot.yml | engineering | ready (conduct contact and responder names: **pending human input**) |
+| 17 | Public documentation is complete: INSTALL, UPGRADING, ROLLBACK, UNINSTALL, TROUBLESHOOTING, SUPPLY-CHAIN, QUICKSTART, BOUNDARY, EVIDENCE, SECURITY, THREAT-MODEL, RELEASE-GATE in `docs/`, with Chinese counterparts where `docs/zh/` exists; README lists them in English and Chinese; every link resolves | engineering | ready |
+| 18 | Decoupling is machine-verified: DECOUPLING.json reports `decoupled: true` with an empty surface/comment/coupling hit list over the packaged files; no packaged file references the packaging or project-layout paths | engineering | ready (build-time scan) |
+| 19 | Machine release gate `open-release-gate` passes on the packaged directory (checks 1, 13–18 mechanically) | engineering | ready |
 
-Until checks 7 and 8 are signed, the package must not be published. A green build is not a release.
+Until checks 7, 8 and 15 are signed, and check 16 has a real conduct contact and responder names, the package must not be published. A green build is not a release.
+
+The release gate is a blocking gate: any failed check rejects the release; the only exception is a written ruling by the release owner recorded in the project register.
 
 The decision record is a process aid, not a legal or compliance opinion. Do not market it as one.

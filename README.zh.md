@@ -12,8 +12,8 @@
 这是免费内核：记录 schema、命令行入口、Claude / Codex / DSH 适配。身份、SSO、多租户服务、
 策略包和审计导出属于单独的企业件。
 
-- 版本：v1.4.0（见 [package.json](package.json)）。
-- 许可证：Apache-2.0（免费内核，永久）。
+- 版本：v1.4.0（见 [package.json](package.json) 与 [CHANGELOG.md](CHANGELOG.md)）。
+- 许可证：Functional Source License, Version 1.1, MIT Future License（`FSL-1.1-MIT`）—— Fair Source。源码公开；允许内部使用、非商业教育与非商业研究、专业服务；不允许竞争性使用。每个版本在首次公开发布日期满两周年后转为 MIT 许可（该日期记在 [NOTICE](NOTICE)）。
 - 边界：辅助决策记录，**不是**法律或合规意见。
 - 不联网；记录只写到你指定的目录。
 - v1.4 增加 P1 层：脏树采集 fail-closed、四层证据链与链尖、审批密钥绑定（--trusted-approvers）、
@@ -63,21 +63,20 @@ New-Item -ItemType Directory -Force (Split-Path $dst) | Out-Null
 Copy-Item -Recurse -Force $src $dst
 ~~~
 
-如果发布到 npm，同一个入口可以用 npx si-xiang。**打包器产出的发布包**会带上 .wflow 运行时；
-源树本身没有（因此 package.json 的 files 不再列 .wflow）。
+如果发布到 npm，同一个入口可以用 npx si-xiang。发布包包含隐藏的 `.wflow/` 运行时目录：内容是打包时生成的构建产物，并列在 package.json 的 "files" 里。不要手工修改 `.wflow/` 下的文件；构建说明见 [NOTICE](NOTICE)。
 
 ## 支持的平台
 
 | 平台 | 状态 | 说明 |
 |:--|:--|:--|
 | Windows 10+（PowerShell 或 cmd，Node 20+） | 本机已实测 | 完整测试（`npm test`）在 Windows 上跑；运行时由 `Copy-Item -Recurse` 复制 |
-| Linux | 本机未验证 | CI 配方定义了 `ubuntu-latest` 作业；尚无本机实测 |
-| macOS | 本机未验证 | CI 配方定义了 `macos-latest` 作业；尚无本机实测 |
+| Linux | 本机未验证 | CI 工作流定义了 `ubuntu-latest` 作业；尚无实测 |
+| macOS | 本机未验证 | CI 工作流定义了 `macos-latest` 作业；尚无实测 |
 | 鸿蒙及其他平台 | 未实测，不做承诺 | 这些平台没有任何验证 |
 
 "未验证"就是字面意思：没验证的平台不算支持。包内没有平台专属分支（`process.platform` 只作为
-元数据记录到执行证据里；文件路径用 `path.join` / `path.resolve` 拼）。CI 配方
-（`ci/github-actions.yml`）声明了 ubuntu / macos / windows 矩阵；因为还没发布，它尚未跑过。
+元数据记录到执行证据里；文件路径用 `path.join` / `path.resolve` 拼）。CI 工作流
+（`.github/workflows/ci.yml`）声明了 ubuntu / macos / windows 矩阵；因为还没发布，它尚未跑过。
 
 ## 决策卡
 
@@ -225,8 +224,24 @@ node bin/preflight.js --delegate draft.json
 - [README.zh.md](README.zh.md) — 本文件
 - [SKILL.zh.md](SKILL.zh.md) — 中文技能说明
 - [docs/zh/QUICKSTART.md](docs/zh/QUICKSTART.md)
+- [docs/zh/INSTALL.md](docs/zh/INSTALL.md)
+- [docs/zh/UPGRADING.md](docs/zh/UPGRADING.md)
+- [docs/zh/ROLLBACK.md](docs/zh/ROLLBACK.md)
+- [docs/zh/UNINSTALL.md](docs/zh/UNINSTALL.md)
+- [docs/zh/TROUBLESHOOTING.md](docs/zh/TROUBLESHOOTING.md)
+- [docs/zh/SUPPLY-CHAIN.md](docs/zh/SUPPLY-CHAIN.md)
 - [docs/zh/BOUNDARY.md](docs/zh/BOUNDARY.md)
 - [docs/zh/EVIDENCE.md](docs/zh/EVIDENCE.md)
 - [docs/THREAT-MODEL.md](docs/THREAT-MODEL.md) — 威胁模型
+- [docs/zh/THREAT-MODEL.md](docs/zh/THREAT-MODEL.md) — 威胁模型（中文）
 - [docs/zh/SECURITY.md](docs/zh/SECURITY.md)
 - [docs/zh/RELEASE-GATE.md](docs/zh/RELEASE-GATE.md)
+
+## 项目文件
+
+- [CONTRIBUTING.md](CONTRIBUTING.md) — 开发环境、改动规则、改动证据
+- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) — 社区准则与报告方式
+- [SECURITY.md](SECURITY.md) — 漏洞报告与安全边界
+- [CHANGELOG.md](CHANGELOG.md) — 版本记录
+- [NOTICE](NOTICE) · [PATENTS](PATENTS) · [TRADEMARKS](TRADEMARKS) · [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES)
+- [docs/INSTALL.md](docs/INSTALL.md) · [docs/UPGRADING.md](docs/UPGRADING.md) · [docs/ROLLBACK.md](docs/ROLLBACK.md) · [docs/UNINSTALL.md](docs/UNINSTALL.md) · [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) · [docs/SUPPLY-CHAIN.md](docs/SUPPLY-CHAIN.md)（英文）

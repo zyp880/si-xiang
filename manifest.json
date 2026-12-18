@@ -7,7 +7,7 @@
   "version": "1.4.0",
   "apiVersion": 1,
   "description": "Decision Proof Chain (决策凭证链) — decision, execution, artifact and signoff evidence with an Ed25519-signed delivery bundle.",
-  "license": "Apache-2.0",
+  "license": "FSL-1.1-MIT",
   "product": true,
   "entrypoint": {
     "command": "node bin/preflight.js",
@@ -48,6 +48,31 @@
   },
   "components": [
     {
+      "path": ".gitattributes",
+      "role": "support",
+      "kind": "md"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "role": "support",
+      "kind": "yml"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "role": "support",
+      "kind": "yml"
+    },
+    {
+      "path": ".gitignore",
+      "role": "support",
+      "kind": "md"
+    },
+    {
       "path": ".wflow/data/four-symbol-schema.json",
       "role": "schema",
       "kind": "json"
@@ -73,6 +98,11 @@
       "kind": "js"
     },
     {
+      "path": "AGENTS.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
       "path": "bin/preflight.js",
       "role": "entry",
       "kind": "js"
@@ -83,9 +113,19 @@
       "kind": "js"
     },
     {
-      "path": "ci/github-actions.yml",
+      "path": "CHANGELOG.md",
       "role": "support",
-      "kind": "yml"
+      "kind": "md"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "role": "support",
+      "kind": "md"
     },
     {
       "path": "directory/anthropic-community.md",
@@ -108,6 +148,11 @@
       "kind": "md"
     },
     {
+      "path": "docs/INSTALL.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
       "path": "docs/QUICKSTART.md",
       "role": "support",
       "kind": "md"
@@ -118,12 +163,37 @@
       "kind": "md"
     },
     {
+      "path": "docs/ROLLBACK.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
       "path": "docs/SECURITY.md",
       "role": "support",
       "kind": "md"
     },
     {
+      "path": "docs/SUPPLY-CHAIN.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
       "path": "docs/THREAT-MODEL.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
+      "path": "docs/TROUBLESHOOTING.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
+      "path": "docs/UNINSTALL.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
+      "path": "docs/UPGRADING.md",
       "role": "support",
       "kind": "md"
     },
@@ -138,6 +208,11 @@
       "kind": "md"
     },
     {
+      "path": "docs/zh/INSTALL.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
       "path": "docs/zh/QUICKSTART.md",
       "role": "support",
       "kind": "md"
@@ -148,7 +223,37 @@
       "kind": "md"
     },
     {
+      "path": "docs/zh/ROLLBACK.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
       "path": "docs/zh/SECURITY.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
+      "path": "docs/zh/SUPPLY-CHAIN.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
+      "path": "docs/zh/THREAT-MODEL.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
+      "path": "docs/zh/TROUBLESHOOTING.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
+      "path": "docs/zh/UNINSTALL.md",
+      "role": "support",
+      "kind": "md"
+    },
+    {
+      "path": "docs/zh/UPGRADING.md",
       "role": "support",
       "kind": "md"
     },
@@ -238,6 +343,11 @@
       "kind": "json"
     },
     {
+      "path": "PATENTS",
+      "role": "support",
+      "kind": "md"
+    },
+    {
       "path": "policy.json",
       "role": "support",
       "kind": "json"
@@ -296,6 +406,16 @@
       "path": "scripts/test.js",
       "role": "support",
       "kind": "js"
+    },
+    {
+      "path": "scripts/verify-manifest.js",
+      "role": "support",
+      "kind": "js"
+    },
+    {
+      "path": "SECURITY.md",
+      "role": "support",
+      "kind": "md"
     },
     {
       "path": "SKILL.md",
@@ -473,6 +593,16 @@
       "kind": "js"
     },
     {
+      "path": "THIRD-PARTY-NOTICES",
+      "role": "support",
+      "kind": "md"
+    },
+    {
+      "path": "TRADEMARKS",
+      "role": "support",
+      "kind": "md"
+    },
+    {
       "path": "vocab.json",
       "role": "support",
       "kind": "json"
@@ -515,488 +645,644 @@
       "transform": "comments"
     },
     {
+      "path": ".gitattributes",
+      "sourcePath": ".gitattributes",
+      "sourceSha256": "65cd02ac00c99ab89f64db57993ff40cc8de43e35d46f724a85866ab4ab8c139",
+      "packagedSha256": "65cd02ac00c99ab89f64db57993ff40cc8de43e35d46f724a85866ab4ab8c139"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "sourcePath": ".github/dependabot.yml",
+      "sourceSha256": "640d01015a0951bf267639cebc2a1a67303fb29b81cf7576f59e761b1e552817",
+      "packagedSha256": "640d01015a0951bf267639cebc2a1a67303fb29b81cf7576f59e761b1e552817"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "sourcePath": ".github/PULL_REQUEST_TEMPLATE.md",
+      "sourceSha256": "0daaa2befba73bc4965cf9fb41f63709c72122b1f29615ccfd7d328dd7454029",
+      "packagedSha256": "0daaa2befba73bc4965cf9fb41f63709c72122b1f29615ccfd7d328dd7454029"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "sourcePath": ".github/workflows/ci.yml",
+      "sourceSha256": "750e7a1e102ab4ec3b3f3aff8476ef3e2400e88d32cf289837738f846a734a3d",
+      "packagedSha256": "750e7a1e102ab4ec3b3f3aff8476ef3e2400e88d32cf289837738f846a734a3d"
+    },
+    {
+      "path": ".gitignore",
+      "sourcePath": ".gitignore",
+      "sourceSha256": "ff97d8f1bb9260d7711116eaf48ce883874b863bb140a9a854db5d907a020fff",
+      "packagedSha256": "ff97d8f1bb9260d7711116eaf48ce883874b863bb140a9a854db5d907a020fff"
+    },
+    {
+      "path": "AGENTS.md",
+      "sourcePath": "AGENTS.md",
+      "sourceSha256": "e552d253e7041525cb31c77804c29342a8d71acde6e91c5b09e48017deb2dcc3",
+      "packagedSha256": "e552d253e7041525cb31c77804c29342a8d71acde6e91c5b09e48017deb2dcc3"
+    },
+    {
       "path": "bin/preflight.js",
-      "sourcePath": "open/si-xiang/bin/preflight.js",
+      "sourcePath": "bin/preflight.js",
       "sourceSha256": "077074df4a056a8afcf682b99d0695006c785b2e0971a33d047fa4d5422a4dab",
       "packagedSha256": "077074df4a056a8afcf682b99d0695006c785b2e0971a33d047fa4d5422a4dab"
     },
     {
       "path": "bin/stage-b.js",
-      "sourcePath": "open/si-xiang/bin/stage-b.js",
+      "sourcePath": "bin/stage-b.js",
       "sourceSha256": "3e20583865bbb15dac1ae03197ba1f87d5c1e6cd0dc0c7f234104f2757451bb9",
       "packagedSha256": "3e20583865bbb15dac1ae03197ba1f87d5c1e6cd0dc0c7f234104f2757451bb9"
     },
     {
-      "path": "ci/github-actions.yml",
-      "sourcePath": "open/si-xiang/ci/github-actions.yml",
-      "sourceSha256": "20a2f631121e15e67240e6479ea6439927e6b56cf37d3ee84aecca9847154ea1",
-      "packagedSha256": "20a2f631121e15e67240e6479ea6439927e6b56cf37d3ee84aecca9847154ea1"
+      "path": "CHANGELOG.md",
+      "sourcePath": "CHANGELOG.md",
+      "sourceSha256": "7d9e0277ba6360d92b7286168a0f5d62081ef11c82b06919a19302842c3c56bd",
+      "packagedSha256": "7d9e0277ba6360d92b7286168a0f5d62081ef11c82b06919a19302842c3c56bd"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "sourcePath": "CODE_OF_CONDUCT.md",
+      "sourceSha256": "fe9c1a8f3e6c6b02051e737fb810c26b14be6d7291aa3af756865674f9b4ceee",
+      "packagedSha256": "fe9c1a8f3e6c6b02051e737fb810c26b14be6d7291aa3af756865674f9b4ceee"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sourcePath": "CONTRIBUTING.md",
+      "sourceSha256": "70757fd602636cddd98e0a041d376168e020f99f2d7c0b4ee19ea3f95b091fdd",
+      "packagedSha256": "70757fd602636cddd98e0a041d376168e020f99f2d7c0b4ee19ea3f95b091fdd"
     },
     {
       "path": "directory/anthropic-community.md",
-      "sourcePath": "open/si-xiang/directory/anthropic-community.md",
-      "sourceSha256": "8a9dc61fa4604708e73c0c8163bea910eca2156f30637db24f98ed6ad82f2dc1",
-      "packagedSha256": "8a9dc61fa4604708e73c0c8163bea910eca2156f30637db24f98ed6ad82f2dc1"
+      "sourcePath": "directory/anthropic-community.md",
+      "sourceSha256": "f677f7748b63782c86317baa02b463ed918bc9d1fe29827129e14b7f5a24119d",
+      "packagedSha256": "f677f7748b63782c86317baa02b463ed918bc9d1fe29827129e14b7f5a24119d"
     },
     {
       "path": "directory/skills-sh.md",
-      "sourcePath": "open/si-xiang/directory/skills-sh.md",
-      "sourceSha256": "8687e3be98eeba0c323f28a33b134a8f2ba18ed25e560c90fe469960c9b1e0cc",
-      "packagedSha256": "8687e3be98eeba0c323f28a33b134a8f2ba18ed25e560c90fe469960c9b1e0cc"
+      "sourcePath": "directory/skills-sh.md",
+      "sourceSha256": "d12be9d02b606752105412a39727a74a0933d725c49849533eb639c948aaabe6",
+      "packagedSha256": "d12be9d02b606752105412a39727a74a0933d725c49849533eb639c948aaabe6"
     },
     {
       "path": "docs/BOUNDARY.md",
-      "sourcePath": "open/si-xiang/docs/BOUNDARY.md",
+      "sourcePath": "docs/BOUNDARY.md",
       "sourceSha256": "ca663a33e9c28bff57f978f8fc25e6f48e0b104a0a934a5e0d72fdd363af3a81",
       "packagedSha256": "ca663a33e9c28bff57f978f8fc25e6f48e0b104a0a934a5e0d72fdd363af3a81"
     },
     {
       "path": "docs/EVIDENCE.md",
-      "sourcePath": "open/si-xiang/docs/EVIDENCE.md",
+      "sourcePath": "docs/EVIDENCE.md",
       "sourceSha256": "6e7b0dc862b081e500a03a9632d103c9b418313b70d8fcef147d5c1767af5784",
       "packagedSha256": "6e7b0dc862b081e500a03a9632d103c9b418313b70d8fcef147d5c1767af5784"
     },
     {
+      "path": "docs/INSTALL.md",
+      "sourcePath": "docs/INSTALL.md",
+      "sourceSha256": "aae69ca3e13775bf51c6962f5bf676336aea95c688f21a68f77ad6a71b32069e",
+      "packagedSha256": "aae69ca3e13775bf51c6962f5bf676336aea95c688f21a68f77ad6a71b32069e"
+    },
+    {
       "path": "docs/QUICKSTART.md",
-      "sourcePath": "open/si-xiang/docs/QUICKSTART.md",
+      "sourcePath": "docs/QUICKSTART.md",
       "sourceSha256": "79d08821d718ddcbe2cce43106ecc29af5ccec8627d106ca67762da23a4f31f6",
       "packagedSha256": "79d08821d718ddcbe2cce43106ecc29af5ccec8627d106ca67762da23a4f31f6"
     },
     {
       "path": "docs/RELEASE-GATE.md",
-      "sourcePath": "open/si-xiang/docs/RELEASE-GATE.md",
-      "sourceSha256": "b138409321a182ec4975780d2b6569a274e1b6d7d8a04257804e4dd1ad7a1dad",
-      "packagedSha256": "b138409321a182ec4975780d2b6569a274e1b6d7d8a04257804e4dd1ad7a1dad"
+      "sourcePath": "docs/RELEASE-GATE.md",
+      "sourceSha256": "d668f1b96875d93dc85463051226a0ac58ea8553faf5b42862584c44d9a30c0c",
+      "packagedSha256": "d668f1b96875d93dc85463051226a0ac58ea8553faf5b42862584c44d9a30c0c"
+    },
+    {
+      "path": "docs/ROLLBACK.md",
+      "sourcePath": "docs/ROLLBACK.md",
+      "sourceSha256": "2e43037d50a5442e1ec37040a51a1bfe57c7abdf29440e147a15b36574a68a86",
+      "packagedSha256": "2e43037d50a5442e1ec37040a51a1bfe57c7abdf29440e147a15b36574a68a86"
     },
     {
       "path": "docs/SECURITY.md",
-      "sourcePath": "open/si-xiang/docs/SECURITY.md",
+      "sourcePath": "docs/SECURITY.md",
       "sourceSha256": "276b6e8e058808a5ba25525695b9cf946165f2b760a8a7ce6f6b41fb0959a4a4",
       "packagedSha256": "276b6e8e058808a5ba25525695b9cf946165f2b760a8a7ce6f6b41fb0959a4a4"
     },
     {
+      "path": "docs/SUPPLY-CHAIN.md",
+      "sourcePath": "docs/SUPPLY-CHAIN.md",
+      "sourceSha256": "0086195e5be6628c0c2c2ee35a4cff6819076e75ce05a41a107cbdfb77fab231",
+      "packagedSha256": "0086195e5be6628c0c2c2ee35a4cff6819076e75ce05a41a107cbdfb77fab231"
+    },
+    {
       "path": "docs/THREAT-MODEL.md",
-      "sourcePath": "open/si-xiang/docs/THREAT-MODEL.md",
-      "sourceSha256": "e63bf04fb383881f0f7acd3fca1340c57e3e67725eeadf79d17f7e0f2bd418a1",
-      "packagedSha256": "e63bf04fb383881f0f7acd3fca1340c57e3e67725eeadf79d17f7e0f2bd418a1"
+      "sourcePath": "docs/THREAT-MODEL.md",
+      "sourceSha256": "92f0bc411a8a68b60a2e15f0c7d91b0c9fb639438c5b5a5dc7d0b4699cffcafb",
+      "packagedSha256": "92f0bc411a8a68b60a2e15f0c7d91b0c9fb639438c5b5a5dc7d0b4699cffcafb"
+    },
+    {
+      "path": "docs/TROUBLESHOOTING.md",
+      "sourcePath": "docs/TROUBLESHOOTING.md",
+      "sourceSha256": "793f20a05e8f07d070d7c6fd22461c26b58adb9dbf60722b8053365ca433b0c7",
+      "packagedSha256": "793f20a05e8f07d070d7c6fd22461c26b58adb9dbf60722b8053365ca433b0c7"
+    },
+    {
+      "path": "docs/UNINSTALL.md",
+      "sourcePath": "docs/UNINSTALL.md",
+      "sourceSha256": "9203969f876edc442338b67d37e74665cf0da4a64fc813533f8e386513a05f09",
+      "packagedSha256": "9203969f876edc442338b67d37e74665cf0da4a64fc813533f8e386513a05f09"
+    },
+    {
+      "path": "docs/UPGRADING.md",
+      "sourcePath": "docs/UPGRADING.md",
+      "sourceSha256": "db56ee4c345bf287f61412720bc457d3e8db91d15e41924b21f354f07c76f60c",
+      "packagedSha256": "db56ee4c345bf287f61412720bc457d3e8db91d15e41924b21f354f07c76f60c"
     },
     {
       "path": "docs/zh/BOUNDARY.md",
-      "sourcePath": "open/si-xiang/docs/zh/BOUNDARY.md",
+      "sourcePath": "docs/zh/BOUNDARY.md",
       "sourceSha256": "5e995fd57af1e437bbf6fa93fa66c5bb82eba95a11bb38d24e672819bcc28f89",
       "packagedSha256": "5e995fd57af1e437bbf6fa93fa66c5bb82eba95a11bb38d24e672819bcc28f89"
     },
     {
       "path": "docs/zh/EVIDENCE.md",
-      "sourcePath": "open/si-xiang/docs/zh/EVIDENCE.md",
+      "sourcePath": "docs/zh/EVIDENCE.md",
       "sourceSha256": "8a362e1395f8aee19d92cf4ab28cfa1da81aa012accb6a94b94a2a0f3dd06feb",
       "packagedSha256": "8a362e1395f8aee19d92cf4ab28cfa1da81aa012accb6a94b94a2a0f3dd06feb"
     },
     {
+      "path": "docs/zh/INSTALL.md",
+      "sourcePath": "docs/zh/INSTALL.md",
+      "sourceSha256": "d9eb7dcff7997bbc062e962005f24820bdde8ae31c80bb67097b1ad7751589fa",
+      "packagedSha256": "d9eb7dcff7997bbc062e962005f24820bdde8ae31c80bb67097b1ad7751589fa"
+    },
+    {
       "path": "docs/zh/QUICKSTART.md",
-      "sourcePath": "open/si-xiang/docs/zh/QUICKSTART.md",
+      "sourcePath": "docs/zh/QUICKSTART.md",
       "sourceSha256": "9bf6efc4b11849c94a9a73a93de2c00c12ab020c6af470d9488f0edfe6a835e7",
       "packagedSha256": "9bf6efc4b11849c94a9a73a93de2c00c12ab020c6af470d9488f0edfe6a835e7"
     },
     {
       "path": "docs/zh/RELEASE-GATE.md",
-      "sourcePath": "open/si-xiang/docs/zh/RELEASE-GATE.md",
-      "sourceSha256": "bb507d205149f9e8fecfdd40d321efa57139b2875fb422bbb403dd56a6494fd7",
-      "packagedSha256": "bb507d205149f9e8fecfdd40d321efa57139b2875fb422bbb403dd56a6494fd7"
+      "sourcePath": "docs/zh/RELEASE-GATE.md",
+      "sourceSha256": "e44ce45faa70fcbde30f2c3bda1d48530201a3b92e56836d04b66491d68eac23",
+      "packagedSha256": "e44ce45faa70fcbde30f2c3bda1d48530201a3b92e56836d04b66491d68eac23"
+    },
+    {
+      "path": "docs/zh/ROLLBACK.md",
+      "sourcePath": "docs/zh/ROLLBACK.md",
+      "sourceSha256": "24407cc74cd45f4fdacf39a988ecf1117524a76377d188419fd731231be7c5e1",
+      "packagedSha256": "24407cc74cd45f4fdacf39a988ecf1117524a76377d188419fd731231be7c5e1"
     },
     {
       "path": "docs/zh/SECURITY.md",
-      "sourcePath": "open/si-xiang/docs/zh/SECURITY.md",
+      "sourcePath": "docs/zh/SECURITY.md",
       "sourceSha256": "f96e69b08fe149016dfc7767ed1f020b90dcaedd8a96a9d6c874d64c515fab83",
       "packagedSha256": "f96e69b08fe149016dfc7767ed1f020b90dcaedd8a96a9d6c874d64c515fab83"
     },
     {
+      "path": "docs/zh/SUPPLY-CHAIN.md",
+      "sourcePath": "docs/zh/SUPPLY-CHAIN.md",
+      "sourceSha256": "ea93b4ebbe455e81dbc0dada495c9ee8ee2605de7544338cccfade64248aedc8",
+      "packagedSha256": "ea93b4ebbe455e81dbc0dada495c9ee8ee2605de7544338cccfade64248aedc8"
+    },
+    {
+      "path": "docs/zh/THREAT-MODEL.md",
+      "sourcePath": "docs/zh/THREAT-MODEL.md",
+      "sourceSha256": "b748609637ed7d7db4d5db4e2450d0b049b93d3417174299c9515be86ade607f",
+      "packagedSha256": "b748609637ed7d7db4d5db4e2450d0b049b93d3417174299c9515be86ade607f"
+    },
+    {
+      "path": "docs/zh/TROUBLESHOOTING.md",
+      "sourcePath": "docs/zh/TROUBLESHOOTING.md",
+      "sourceSha256": "4ab7f338942342baccfedcd13b27e058f573fba52bad9a44dc7feee473b23dc2",
+      "packagedSha256": "4ab7f338942342baccfedcd13b27e058f573fba52bad9a44dc7feee473b23dc2"
+    },
+    {
+      "path": "docs/zh/UNINSTALL.md",
+      "sourcePath": "docs/zh/UNINSTALL.md",
+      "sourceSha256": "f3047fa80b3455f0e1a220811668c0385fc319a76e1be3515419d9959f1487f0",
+      "packagedSha256": "f3047fa80b3455f0e1a220811668c0385fc319a76e1be3515419d9959f1487f0"
+    },
+    {
+      "path": "docs/zh/UPGRADING.md",
+      "sourcePath": "docs/zh/UPGRADING.md",
+      "sourceSha256": "1452f90c4cbe867549eedbf92b7ef3ad31400154b6bfb2e2e171a92584c49067",
+      "packagedSha256": "1452f90c4cbe867549eedbf92b7ef3ad31400154b6bfb2e2e171a92584c49067"
+    },
+    {
       "path": "examples/README.md",
-      "sourcePath": "open/si-xiang/examples/README.md",
+      "sourcePath": "examples/README.md",
       "sourceSha256": "8d8825c996a46f4d9f06ff3f6f14dac362d49be9d09f363f45f1afe192a763a8",
       "packagedSha256": "8d8825c996a46f4d9f06ff3f6f14dac362d49be9d09f363f45f1afe192a763a8"
     },
     {
       "path": "examples/task-known.json",
-      "sourcePath": "open/si-xiang/examples/task-known.json",
+      "sourcePath": "examples/task-known.json",
       "sourceSha256": "2fd1a18cf5cf2b7606017b7291000fa86419996da05f459d96ce2dac392e8529",
       "packagedSha256": "2fd1a18cf5cf2b7606017b7291000fa86419996da05f459d96ce2dac392e8529"
     },
     {
       "path": "examples/task-missing.json",
-      "sourcePath": "open/si-xiang/examples/task-missing.json",
+      "sourcePath": "examples/task-missing.json",
       "sourceSha256": "a43af3d260ff1a1566e282209d7ad32613f1c4357b86509ccad702078cb16b0d",
       "packagedSha256": "a43af3d260ff1a1566e282209d7ad32613f1c4357b86509ccad702078cb16b0d"
     },
     {
       "path": "examples/task-out-of-scope.json",
-      "sourcePath": "open/si-xiang/examples/task-out-of-scope.json",
+      "sourcePath": "examples/task-out-of-scope.json",
       "sourceSha256": "6ac6c048a8058faf943f50fa9b4bba4240e7b9e979b04250a4614d1814c18563",
       "packagedSha256": "6ac6c048a8058faf943f50fa9b4bba4240e7b9e979b04250a4614d1814c18563"
     },
     {
       "path": "examples/task-uncertain.json",
-      "sourcePath": "open/si-xiang/examples/task-uncertain.json",
+      "sourcePath": "examples/task-uncertain.json",
       "sourceSha256": "1fe2a6a75f2dddde64a30e74021fe48fc203be2fb90525add58d746d0c9361be",
       "packagedSha256": "1fe2a6a75f2dddde64a30e74021fe48fc203be2fb90525add58d746d0c9361be"
     },
     {
       "path": "lib/adapters/otel.js",
-      "sourcePath": "open/si-xiang/lib/adapters/otel.js",
+      "sourcePath": "lib/adapters/otel.js",
       "sourceSha256": "5cf977ed2052862258776f9b4013e53eee10a9b1b63bf02d6c7853438fcc7736",
       "packagedSha256": "5cf977ed2052862258776f9b4013e53eee10a9b1b63bf02d6c7853438fcc7736"
     },
     {
       "path": "lib/evidence.js",
-      "sourcePath": "open/si-xiang/lib/evidence.js",
+      "sourcePath": "lib/evidence.js",
       "sourceSha256": "e38891b4194f993d4ae5372304f49eff4b6ccc18385418736f9302551a85f344",
       "packagedSha256": "e38891b4194f993d4ae5372304f49eff4b6ccc18385418736f9302551a85f344"
     },
     {
       "path": "lib/external.js",
-      "sourcePath": "open/si-xiang/lib/external.js",
+      "sourcePath": "lib/external.js",
       "sourceSha256": "9735c7f0619b218c5b606850289f6652d1efe7498d4e445e129b4c383b47d2a8",
       "packagedSha256": "9735c7f0619b218c5b606850289f6652d1efe7498d4e445e129b4c383b47d2a8"
     },
     {
       "path": "lib/lock.js",
-      "sourcePath": "open/si-xiang/lib/lock.js",
+      "sourcePath": "lib/lock.js",
       "sourceSha256": "a929ffe7b79f54b51024a147f9f7c50f3dc0257622fcdfcbc32fcde4bc847962",
       "packagedSha256": "a929ffe7b79f54b51024a147f9f7c50f3dc0257622fcdfcbc32fcde4bc847962"
     },
     {
       "path": "lib/policy.js",
-      "sourcePath": "open/si-xiang/lib/policy.js",
+      "sourcePath": "lib/policy.js",
       "sourceSha256": "1087cd23fdc66ac5464d622fbfbc870cc22e47477047161fd9e0cb9e8120dcac",
       "packagedSha256": "1087cd23fdc66ac5464d622fbfbc870cc22e47477047161fd9e0cb9e8120dcac"
     },
     {
       "path": "lib/reconcile.js",
-      "sourcePath": "open/si-xiang/lib/reconcile.js",
+      "sourcePath": "lib/reconcile.js",
       "sourceSha256": "b8c2425a691ad486bec49f63bb23785c69a7ec2f0df127fc1ea13509ef5e0744",
       "packagedSha256": "b8c2425a691ad486bec49f63bb23785c69a7ec2f0df127fc1ea13509ef5e0744"
     },
     {
       "path": "lib/schema.js",
-      "sourcePath": "open/si-xiang/lib/schema.js",
+      "sourcePath": "lib/schema.js",
       "sourceSha256": "6f28b1ff4d28bc1e881663f6e00a967b453790188d7efb1c660708511932ccb9",
       "packagedSha256": "6f28b1ff4d28bc1e881663f6e00a967b453790188d7efb1c660708511932ccb9"
     },
     {
       "path": "lib/signing.js",
-      "sourcePath": "open/si-xiang/lib/signing.js",
+      "sourcePath": "lib/signing.js",
       "sourceSha256": "d6a7e3e7ef6b7a3f8d67c4fc6e29210e81a4545561d2f9bae7d33131401c636e",
       "packagedSha256": "d6a7e3e7ef6b7a3f8d67c4fc6e29210e81a4545561d2f9bae7d33131401c636e"
     },
     {
       "path": "lib/stage-b.js",
-      "sourcePath": "open/si-xiang/lib/stage-b.js",
-      "sourceSha256": "adaa5c5da47a26dd0684730516f36b66c45723bd08c2787a2f4d7cb9659958d5",
-      "packagedSha256": "adaa5c5da47a26dd0684730516f36b66c45723bd08c2787a2f4d7cb9659958d5"
+      "sourcePath": "lib/stage-b.js",
+      "sourceSha256": "a6b07dcfb4415a900b8d56a13572cfcb623143e2ac2bef5ca2609e70e453eca7",
+      "packagedSha256": "a6b07dcfb4415a900b8d56a13572cfcb623143e2ac2bef5ca2609e70e453eca7"
     },
     {
       "path": "LICENSE",
-      "sourcePath": "open/si-xiang/LICENSE",
-      "sourceSha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "packagedSha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      "sourcePath": "LICENSE",
+      "sourceSha256": "40eff16307975ad05019c4c897991ea13bbce5503689d554c5b6bd28f918f484",
+      "packagedSha256": "40eff16307975ad05019c4c897991ea13bbce5503689d554c5b6bd28f918f484"
     },
     {
       "path": "NOTICE",
-      "sourcePath": "open/si-xiang/NOTICE",
-      "sourceSha256": "c34e9ccea55bdba29418e75097c00d03ba82f9a496c02fdcf6d3213183d10ed8",
-      "packagedSha256": "c34e9ccea55bdba29418e75097c00d03ba82f9a496c02fdcf6d3213183d10ed8"
+      "sourcePath": "NOTICE",
+      "sourceSha256": "beed2e6b100e26f8b425a895bee09e768e9d3d8ddbc50218d76b3e9b52b8aa69",
+      "packagedSha256": "beed2e6b100e26f8b425a895bee09e768e9d3d8ddbc50218d76b3e9b52b8aa69"
     },
     {
       "path": "package.json",
-      "sourcePath": "open/si-xiang/package.json",
-      "sourceSha256": "8551b274183a8221585055de6e25206a8bc9ed7be695aafa642f239b70696f21",
-      "packagedSha256": "8551b274183a8221585055de6e25206a8bc9ed7be695aafa642f239b70696f21"
+      "sourcePath": "package.json",
+      "sourceSha256": "c5f7becbcc509c8d5ed5ac4f64352a1eb8fb0691a30743567d6ff85244c890bc",
+      "packagedSha256": "c5f7becbcc509c8d5ed5ac4f64352a1eb8fb0691a30743567d6ff85244c890bc"
+    },
+    {
+      "path": "PATENTS",
+      "sourcePath": "PATENTS",
+      "sourceSha256": "1e52bf2017b4e731fdadf2579941af5128bdc40c12f7b674d6aacd6081149d3a",
+      "packagedSha256": "1e52bf2017b4e731fdadf2579941af5128bdc40c12f7b674d6aacd6081149d3a"
     },
     {
       "path": "policy.json",
-      "sourcePath": "open/si-xiang/policy.json",
+      "sourcePath": "policy.json",
       "sourceSha256": "fa05a403a9c4492a8aaf6ebc3cd4bc43ffb6f5cfd55f2bf8134d7fc9b4063b5a",
       "packagedSha256": "fa05a403a9c4492a8aaf6ebc3cd4bc43ffb6f5cfd55f2bf8134d7fc9b4063b5a"
     },
     {
       "path": "README.md",
-      "sourcePath": "open/si-xiang/README.md",
-      "sourceSha256": "11d11ba6d28674a6d7f11094232c4ef026816a6eb241a696ab0a28ba97e02f42",
-      "packagedSha256": "11d11ba6d28674a6d7f11094232c4ef026816a6eb241a696ab0a28ba97e02f42"
+      "sourcePath": "README.md",
+      "sourceSha256": "7fd5c344dc627011e513bf38663ec745ff13ca3c15a2c92d980d2ff5f5d2b9ec",
+      "packagedSha256": "7fd5c344dc627011e513bf38663ec745ff13ca3c15a2c92d980d2ff5f5d2b9ec"
     },
     {
       "path": "README.zh.md",
-      "sourcePath": "open/si-xiang/README.zh.md",
-      "sourceSha256": "ce43c032667dddcb53b43910bcaf6369158405c367b669639dfbb7aea74cb269",
-      "packagedSha256": "ce43c032667dddcb53b43910bcaf6369158405c367b669639dfbb7aea74cb269"
+      "sourcePath": "README.zh.md",
+      "sourceSha256": "51b26f7a8088edeab19add8e43ef6d1584fe74138dbaf627204e564dc4f67282",
+      "packagedSha256": "51b26f7a8088edeab19add8e43ef6d1584fe74138dbaf627204e564dc4f67282"
     },
     {
       "path": "schema/decision-record-1.1.schema.json",
-      "sourcePath": "open/si-xiang/schema/decision-record-1.1.schema.json",
+      "sourcePath": "schema/decision-record-1.1.schema.json",
       "sourceSha256": "3a16cdae858aee0ac36b661c758f4f000e58bb69d1572cdc884e36ce6653a35c",
       "packagedSha256": "3a16cdae858aee0ac36b661c758f4f000e58bb69d1572cdc884e36ce6653a35c"
     },
     {
       "path": "schema/decision-record-1.2.schema.json",
-      "sourcePath": "open/si-xiang/schema/decision-record-1.2.schema.json",
+      "sourcePath": "schema/decision-record-1.2.schema.json",
       "sourceSha256": "ed358233ce99e7039a4db897535acfce601c0c2b6839f146e880344982247bae",
       "packagedSha256": "ed358233ce99e7039a4db897535acfce601c0c2b6839f146e880344982247bae"
     },
     {
       "path": "schema/decision-record-1.3.schema.json",
-      "sourcePath": "open/si-xiang/schema/decision-record-1.3.schema.json",
+      "sourcePath": "schema/decision-record-1.3.schema.json",
       "sourceSha256": "343955b9eaa3ea050c91925d5da95e9bc18dfe2189cae5e2c98dcf63a81f8da0",
       "packagedSha256": "343955b9eaa3ea050c91925d5da95e9bc18dfe2189cae5e2c98dcf63a81f8da0"
     },
     {
       "path": "schema/evidence-layer-1.1.schema.json",
-      "sourcePath": "open/si-xiang/schema/evidence-layer-1.1.schema.json",
+      "sourcePath": "schema/evidence-layer-1.1.schema.json",
       "sourceSha256": "96c5c7df7a9a99bcab57b8807b17a17013e91105f41c3ab73fcd3abc2338a71f",
       "packagedSha256": "96c5c7df7a9a99bcab57b8807b17a17013e91105f41c3ab73fcd3abc2338a71f"
     },
     {
       "path": "schema/trial-plan-1.0.schema.json",
-      "sourcePath": "open/si-xiang/schema/trial-plan-1.0.schema.json",
+      "sourcePath": "schema/trial-plan-1.0.schema.json",
       "sourceSha256": "2a252e37fb9652061ed7e251fd5cb8a656bd264220edbfb966250fcbd2d1c925",
       "packagedSha256": "2a252e37fb9652061ed7e251fd5cb8a656bd264220edbfb966250fcbd2d1c925"
     },
     {
       "path": "schema/trial-result-1.0.schema.json",
-      "sourcePath": "open/si-xiang/schema/trial-result-1.0.schema.json",
+      "sourcePath": "schema/trial-result-1.0.schema.json",
       "sourceSha256": "cc586a639490981a4c20dd2e4b9e1ee7b806266d301107adbb5ba46967350799",
       "packagedSha256": "cc586a639490981a4c20dd2e4b9e1ee7b806266d301107adbb5ba46967350799"
     },
     {
       "path": "scripts/patch-manifest.js",
-      "sourcePath": "open/si-xiang/scripts/patch-manifest.js",
+      "sourcePath": "scripts/patch-manifest.js",
       "sourceSha256": "77709e8b17bc0f411db5ec5afce03ba28705c1744f1428e0ce05749810c3260b",
       "packagedSha256": "77709e8b17bc0f411db5ec5afce03ba28705c1744f1428e0ce05749810c3260b"
     },
     {
       "path": "scripts/seal-manifest.js",
-      "sourcePath": "open/si-xiang/scripts/seal-manifest.js",
+      "sourcePath": "scripts/seal-manifest.js",
       "sourceSha256": "6b1cbf6faa54272a061ff414741a4093201ef1b8746c68af08ee23421a6251e0",
       "packagedSha256": "6b1cbf6faa54272a061ff414741a4093201ef1b8746c68af08ee23421a6251e0"
     },
     {
       "path": "scripts/test.js",
-      "sourcePath": "open/si-xiang/scripts/test.js",
+      "sourcePath": "scripts/test.js",
       "sourceSha256": "8c4bded522be75484e9cd3560730e147c0f009ea1307deaccace5dc92cf3ab8f",
       "packagedSha256": "8c4bded522be75484e9cd3560730e147c0f009ea1307deaccace5dc92cf3ab8f"
     },
     {
+      "path": "scripts/verify-manifest.js",
+      "sourcePath": "scripts/verify-manifest.js",
+      "sourceSha256": "3eea2a7dc931811487c17cc2452a50253e5ff2079e5b73ed988fe19c9c1ed35e",
+      "packagedSha256": "3eea2a7dc931811487c17cc2452a50253e5ff2079e5b73ed988fe19c9c1ed35e"
+    },
+    {
+      "path": "SECURITY.md",
+      "sourcePath": "SECURITY.md",
+      "sourceSha256": "4591fd4dcdbd8e510d3215bc982510baaaa55541f7684f30e2f684fcfa08b056",
+      "packagedSha256": "4591fd4dcdbd8e510d3215bc982510baaaa55541f7684f30e2f684fcfa08b056"
+    },
+    {
       "path": "SKILL.md",
-      "sourcePath": "open/si-xiang/SKILL.md",
+      "sourcePath": "SKILL.md",
       "sourceSha256": "d75c9395cf53a56c49a65f00bf2250f15235dd5b51cc7abd830d62e16fbd5829",
       "packagedSha256": "d75c9395cf53a56c49a65f00bf2250f15235dd5b51cc7abd830d62e16fbd5829"
     },
     {
       "path": "SKILL.zh.md",
-      "sourcePath": "open/si-xiang/SKILL.zh.md",
+      "sourcePath": "SKILL.zh.md",
       "sourceSha256": "25d42d1bef7ff976324e2379a7dd01e466e8223dc1960ac9366a4adc7e659c22",
       "packagedSha256": "25d42d1bef7ff976324e2379a7dd01e466e8223dc1960ac9366a4adc7e659c22"
     },
     {
       "path": "stage-b/ONBOARDING.md",
-      "sourcePath": "open/si-xiang/stage-b/ONBOARDING.md",
+      "sourcePath": "stage-b/ONBOARDING.md",
       "sourceSha256": "02ba95af97f925c68f91f68821bed0b1fcc8fd07e7b989ce5a477d3610ff9a36",
       "packagedSha256": "02ba95af97f925c68f91f68821bed0b1fcc8fd07e7b989ce5a477d3610ff9a36"
     },
     {
       "path": "stage-b/partners/README.md",
-      "sourcePath": "open/si-xiang/stage-b/partners/README.md",
+      "sourcePath": "stage-b/partners/README.md",
       "sourceSha256": "74a6f7c347b3542398890960dc6b1a30e3d00b2a7e8277fad72408ce3dd9e2fe",
       "packagedSha256": "74a6f7c347b3542398890960dc6b1a30e3d00b2a7e8277fad72408ce3dd9e2fe"
     },
     {
       "path": "stage-b/PRIVACY.md",
-      "sourcePath": "open/si-xiang/stage-b/PRIVACY.md",
+      "sourcePath": "stage-b/PRIVACY.md",
       "sourceSha256": "eaf045b014706abe7697b72e79a528646f970e0f275d286fa8eca26e09ac32f4",
       "packagedSha256": "eaf045b014706abe7697b72e79a528646f970e0f275d286fa8eca26e09ac32f4"
     },
     {
       "path": "stage-b/README.md",
-      "sourcePath": "open/si-xiang/stage-b/README.md",
+      "sourcePath": "stage-b/README.md",
       "sourceSha256": "bd7b12dad94bacb258ae3eafbbd76b1ab356b41b3d325e09fbde0ade549058bd",
       "packagedSha256": "bd7b12dad94bacb258ae3eafbbd76b1ab356b41b3d325e09fbde0ade549058bd"
     },
     {
       "path": "stage-b/trial-plan.template.json",
-      "sourcePath": "open/si-xiang/stage-b/trial-plan.template.json",
+      "sourcePath": "stage-b/trial-plan.template.json",
       "sourceSha256": "3b12c6c1bc816b1f3815b037113a4bea9a7806a574fb9f18d28ef31d7a057417",
       "packagedSha256": "3b12c6c1bc816b1f3815b037113a4bea9a7806a574fb9f18d28ef31d7a057417"
     },
     {
       "path": "stage-b/TRIAL-PROTOCOL.md",
-      "sourcePath": "open/si-xiang/stage-b/TRIAL-PROTOCOL.md",
+      "sourcePath": "stage-b/TRIAL-PROTOCOL.md",
       "sourceSha256": "02eb78fb782d8316ae57d185d6571377511f48b2714ea8e51721584ff9507a77",
       "packagedSha256": "02eb78fb782d8316ae57d185d6571377511f48b2714ea8e51721584ff9507a77"
     },
     {
       "path": "stage-b/trials/README.md",
-      "sourcePath": "open/si-xiang/stage-b/trials/README.md",
+      "sourcePath": "stage-b/trials/README.md",
       "sourceSha256": "bf77846e9e33237b14124207c22ca4304378edbd65579d485573641fb75ab4d5",
       "packagedSha256": "bf77846e9e33237b14124207c22ca4304378edbd65579d485573641fb75ab4d5"
     },
     {
       "path": "suggest/claude-prompt.md",
-      "sourcePath": "open/si-xiang/suggest/claude-prompt.md",
+      "sourcePath": "suggest/claude-prompt.md",
       "sourceSha256": "ff59a5a2219e3d2cada3bf44de6011ce74d463ed97db684f15de607e7226db4e",
       "packagedSha256": "ff59a5a2219e3d2cada3bf44de6011ce74d463ed97db684f15de607e7226db4e"
     },
     {
       "path": "suggest/codex-prompt.md",
-      "sourcePath": "open/si-xiang/suggest/codex-prompt.md",
+      "sourcePath": "suggest/codex-prompt.md",
       "sourceSha256": "76b522e786e4ccab7ea4a34348556735d88a2aa2c61d042e5cfad9423313ece7",
       "packagedSha256": "76b522e786e4ccab7ea4a34348556735d88a2aa2c61d042e5cfad9423313ece7"
     },
     {
       "path": "suggest/result.schema.json",
-      "sourcePath": "open/si-xiang/suggest/result.schema.json",
+      "sourcePath": "suggest/result.schema.json",
       "sourceSha256": "3a92e76a8f1945c3e6d61658c526c8e32eb3e9ad926b34da0241ab6de611a69d",
       "packagedSha256": "3a92e76a8f1945c3e6d61658c526c8e32eb3e9ad926b34da0241ab6de611a69d"
     },
     {
       "path": "test/clean-env-probe.js",
-      "sourcePath": "open/si-xiang/test/clean-env-probe.js",
-      "sourceSha256": "9e7bb5edf9ed3248ccc0fcba00ef474a9e4b27c3b378b9f8f30c92ba0336a675",
-      "packagedSha256": "9e7bb5edf9ed3248ccc0fcba00ef474a9e4b27c3b378b9f8f30c92ba0336a675"
+      "sourcePath": "test/clean-env-probe.js",
+      "sourceSha256": "1b3762c774a562029d232cdfeb1d0d5b55194137afaf4c1e8d90180e33593061",
+      "packagedSha256": "1b3762c774a562029d232cdfeb1d0d5b55194137afaf4c1e8d90180e33593061"
     },
     {
       "path": "test/evidence.test.js",
-      "sourcePath": "open/si-xiang/test/evidence.test.js",
+      "sourcePath": "test/evidence.test.js",
       "sourceSha256": "d2f15544b3beada3f763fb56727f3aea9bedef68bb56a261b9d2623f5877bc01",
       "packagedSha256": "d2f15544b3beada3f763fb56727f3aea9bedef68bb56a261b9d2623f5877bc01"
     },
     {
       "path": "test/p0-approve.test.js",
-      "sourcePath": "open/si-xiang/test/p0-approve.test.js",
+      "sourcePath": "test/p0-approve.test.js",
       "sourceSha256": "f10cb956f110299a5b945fd6bd59967b4ad897f6435bc10e7c3cdb1f430ebd73",
       "packagedSha256": "f10cb956f110299a5b945fd6bd59967b4ad897f6435bc10e7c3cdb1f430ebd73"
     },
     {
       "path": "test/p0-exec.test.js",
-      "sourcePath": "open/si-xiang/test/p0-exec.test.js",
+      "sourcePath": "test/p0-exec.test.js",
       "sourceSha256": "a4deb24264b648f317741b8d9a0728c4b06606c5c0d828811e104e1a20e3a5ca",
       "packagedSha256": "a4deb24264b648f317741b8d9a0728c4b06606c5c0d828811e104e1a20e3a5ca"
     },
     {
       "path": "test/p0-helpers.js",
-      "sourcePath": "open/si-xiang/test/p0-helpers.js",
+      "sourcePath": "test/p0-helpers.js",
       "sourceSha256": "b1001de620c5f687bc75cce1eea25ce7037cfab37b78f243c769767a07c01c22",
       "packagedSha256": "b1001de620c5f687bc75cce1eea25ce7037cfab37b78f243c769767a07c01c22"
     },
     {
       "path": "test/p0-signature.test.js",
-      "sourcePath": "open/si-xiang/test/p0-signature.test.js",
+      "sourcePath": "test/p0-signature.test.js",
       "sourceSha256": "a466058fc57a017053b340fa13dcd4d6866133634ffd55286ba03aa3135f6f83",
       "packagedSha256": "a466058fc57a017053b340fa13dcd4d6866133634ffd55286ba03aa3135f6f83"
     },
     {
       "path": "test/p0-timing.test.js",
-      "sourcePath": "open/si-xiang/test/p0-timing.test.js",
+      "sourcePath": "test/p0-timing.test.js",
       "sourceSha256": "3237a8c41584c9461a836c4b2d96aa1e423052fb10b15ed52304e0506204c4ef",
       "packagedSha256": "3237a8c41584c9461a836c4b2d96aa1e423052fb10b15ed52304e0506204c4ef"
     },
     {
       "path": "test/p1-adapter.test.js",
-      "sourcePath": "open/si-xiang/test/p1-adapter.test.js",
+      "sourcePath": "test/p1-adapter.test.js",
       "sourceSha256": "b1ae1acbf08d2f0a414420aa0e7512ee51a284a8898f96656a75d41e72524ddf",
       "packagedSha256": "b1ae1acbf08d2f0a414420aa0e7512ee51a284a8898f96656a75d41e72524ddf"
     },
     {
       "path": "test/p1-approval-key.test.js",
-      "sourcePath": "open/si-xiang/test/p1-approval-key.test.js",
+      "sourcePath": "test/p1-approval-key.test.js",
       "sourceSha256": "5ca5f1ff4a7a96abee61974c143232e5856078df4972c89bccae4f57170fc7f2",
       "packagedSha256": "5ca5f1ff4a7a96abee61974c143232e5856078df4972c89bccae4f57170fc7f2"
     },
     {
       "path": "test/p1-chain.test.js",
-      "sourcePath": "open/si-xiang/test/p1-chain.test.js",
+      "sourcePath": "test/p1-chain.test.js",
       "sourceSha256": "c42aaac1983236db319f60fce5577f0e6b368a4b61e051086d75a04d3e10cf79",
       "packagedSha256": "c42aaac1983236db319f60fce5577f0e6b368a4b61e051086d75a04d3e10cf79"
     },
     {
       "path": "test/p1-delegate-atomic.test.js",
-      "sourcePath": "open/si-xiang/test/p1-delegate-atomic.test.js",
+      "sourcePath": "test/p1-delegate-atomic.test.js",
       "sourceSha256": "ead663a7b178ae4d1ae3bfcab3133cf87bf4f35af3e07bc0878a4d1415a98f60",
       "packagedSha256": "ead663a7b178ae4d1ae3bfcab3133cf87bf4f35af3e07bc0878a4d1415a98f60"
     },
     {
       "path": "test/p1-dirty.test.js",
-      "sourcePath": "open/si-xiang/test/p1-dirty.test.js",
+      "sourcePath": "test/p1-dirty.test.js",
       "sourceSha256": "072f37f71e1b949ebe130c1b482e7b8ca7d18590ca0149ebff3ecad4f45f5a35",
       "packagedSha256": "072f37f71e1b949ebe130c1b482e7b8ca7d18590ca0149ebff3ecad4f45f5a35"
     },
     {
       "path": "test/p1-lock.test.js",
-      "sourcePath": "open/si-xiang/test/p1-lock.test.js",
+      "sourcePath": "test/p1-lock.test.js",
       "sourceSha256": "dec5960310d58b243ad13347d07dad072df780694ebc1c9fde5d86df43b28eb6",
       "packagedSha256": "dec5960310d58b243ad13347d07dad072df780694ebc1c9fde5d86df43b28eb6"
     },
     {
       "path": "test/p1-policy.test.js",
-      "sourcePath": "open/si-xiang/test/p1-policy.test.js",
+      "sourcePath": "test/p1-policy.test.js",
       "sourceSha256": "c8a719c4f656d5df84127fdf100fa177b36190bdfa8eea1a6242eeb9fe478eff",
       "packagedSha256": "c8a719c4f656d5df84127fdf100fa177b36190bdfa8eea1a6242eeb9fe478eff"
     },
     {
       "path": "test/p1-property.test.js",
-      "sourcePath": "open/si-xiang/test/p1-property.test.js",
+      "sourcePath": "test/p1-property.test.js",
       "sourceSha256": "0dd6f5a57457a57d5d147209d2e05f087d980a979b1590d95188f76fb127761d",
       "packagedSha256": "0dd6f5a57457a57d5d147209d2e05f087d980a979b1590d95188f76fb127761d"
     },
     {
       "path": "test/p1-retention.test.js",
-      "sourcePath": "open/si-xiang/test/p1-retention.test.js",
+      "sourcePath": "test/p1-retention.test.js",
       "sourceSha256": "46c3bf2b5547211d179fa168c0457aa7cc5b3bbb594d9b2f407d604c1b8bc5c8",
       "packagedSha256": "46c3bf2b5547211d179fa168c0457aa7cc5b3bbb594d9b2f407d604c1b8bc5c8"
     },
     {
       "path": "test/p1-schema.test.js",
-      "sourcePath": "open/si-xiang/test/p1-schema.test.js",
+      "sourcePath": "test/p1-schema.test.js",
       "sourceSha256": "90553909afb8843076185911b2b81637443ab54cae949dec85a700b982350a6a",
       "packagedSha256": "90553909afb8843076185911b2b81637443ab54cae949dec85a700b982350a6a"
     },
     {
       "path": "test/p1-shell.test.js",
-      "sourcePath": "open/si-xiang/test/p1-shell.test.js",
+      "sourcePath": "test/p1-shell.test.js",
       "sourceSha256": "aba4005012272b9d5271bcf3a4130f1b3ac0067ec47c913a08c9129ccaaf6ddf",
       "packagedSha256": "aba4005012272b9d5271bcf3a4130f1b3ac0067ec47c913a08c9129ccaaf6ddf"
     },
     {
       "path": "test/p1-stage-b.test.js",
-      "sourcePath": "open/si-xiang/test/p1-stage-b.test.js",
+      "sourcePath": "test/p1-stage-b.test.js",
       "sourceSha256": "cf86cf61fbae6df50fbd599d52e4d052336bd7b735dcc0f3cf148271afd21342",
       "packagedSha256": "cf86cf61fbae6df50fbd599d52e4d052336bd7b735dcc0f3cf148271afd21342"
     },
     {
       "path": "test/p2-prompt-escape.test.js",
-      "sourcePath": "open/si-xiang/test/p2-prompt-escape.test.js",
+      "sourcePath": "test/p2-prompt-escape.test.js",
       "sourceSha256": "f86ffdffdd9cc678e2f634016232be3ce335bac1338045c71dc75338d4c8d9c2",
       "packagedSha256": "f86ffdffdd9cc678e2f634016232be3ce335bac1338045c71dc75338d4c8d9c2"
     },
     {
       "path": "test/p2-runtime-lib.test.js",
-      "sourcePath": "open/si-xiang/test/p2-runtime-lib.test.js",
+      "sourcePath": "test/p2-runtime-lib.test.js",
       "sourceSha256": "bfaa0c0b2d0a50e6b1f2da894f37b28dbc04b5ea4655cc1854b5730f258e70c3",
       "packagedSha256": "bfaa0c0b2d0a50e6b1f2da894f37b28dbc04b5ea4655cc1854b5730f258e70c3"
     },
     {
       "path": "test/p3-package-scripts.test.js",
-      "sourcePath": "open/si-xiang/test/p3-package-scripts.test.js",
+      "sourcePath": "test/p3-package-scripts.test.js",
       "sourceSha256": "140ff69901b01afb3b0cfb72e6c6548ae9080e9f3c645d380bd6f63f0f30a5e0",
       "packagedSha256": "140ff69901b01afb3b0cfb72e6c6548ae9080e9f3c645d380bd6f63f0f30a5e0"
     },
     {
       "path": "test/preflight.test.js",
-      "sourcePath": "open/si-xiang/test/preflight.test.js",
+      "sourcePath": "test/preflight.test.js",
       "sourceSha256": "0107030222cca56a52b745dfffadd101bcbdc4d8c77dafb7395269a54efb6444",
       "packagedSha256": "0107030222cca56a52b745dfffadd101bcbdc4d8c77dafb7395269a54efb6444"
     },
     {
+      "path": "THIRD-PARTY-NOTICES",
+      "sourcePath": "THIRD-PARTY-NOTICES",
+      "sourceSha256": "d45afb122b795de9cc1d718c77263cebd635c30d192267c1c5aaacaab15ab8fc",
+      "packagedSha256": "d45afb122b795de9cc1d718c77263cebd635c30d192267c1c5aaacaab15ab8fc"
+    },
+    {
+      "path": "TRADEMARKS",
+      "sourcePath": "TRADEMARKS",
+      "sourceSha256": "584435a24bb8f9e2b8dc1f11b69c5366f1b4ecc28a4ab10cbf8dd1d1febf505a",
+      "packagedSha256": "584435a24bb8f9e2b8dc1f11b69c5366f1b4ecc28a4ab10cbf8dd1d1febf505a"
+    },
+    {
       "path": "vocab.json",
-      "sourcePath": "open/si-xiang/vocab.json",
+      "sourcePath": "vocab.json",
       "sourceSha256": "d757edc94e710d1d5dea4fe0d316bedb750a7e45a2ed1e82287749fa1a2b8c89",
       "packagedSha256": "d757edc94e710d1d5dea4fe0d316bedb750a7e45a2ed1e82287749fa1a2b8c89"
     }

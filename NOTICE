@@ -1,22 +1,67 @@
+si-xiang v1.4.0 Notice
+
+Product
+-------
 si-xiang (Decision Proof Chain / 决策凭证链; formerly Task Preflight)
-Copyright 2026 si-xiang contributors
 
-This package is licensed under the Apache License, Version 2.0.
-See LICENSE for the full license text.
+Canonical repository
+--------------------
+Recorded at publish time; see docs/RELEASE-GATE.md.
 
-Third-party notices
--------------------
-No third-party source code is bundled. The package uses only the Node.js
-standard library.
+License
+-------
+Functional Source License, Version 1.1, MIT Future License
+
+License identifier
+------------------
+FSL-1.1-MIT
+
+Copyright holder
+----------------
+si-xiang contributors
+
+Copyright year
+--------------
+2026
+
+First public availability date for v1.4.0
+-----------------------------------------
+PENDING
+
+Future license
+--------------
+The Software is licensed under the Functional Source License, Version 1.1,
+MIT Future License (FSL-1.1-MIT), as set out in LICENSE. On the second
+anniversary of the first public availability date recorded above for a
+version, that version becomes available under the MIT license, as described
+in the "Grant of Future License" section of LICENSE. Each released version
+keeps its own first public availability date; add one line per version to
+this file at release time.
+
+Until the first public release the date line above holds the unresolved
+placeholder value. Record the real date in this file at release time and
+update it in the same change. A distributable release must not contain
+unresolved legal metadata placeholders.
+
+Fair Source
+-----------
+si-xiang is Fair Source: the source is public and every non-Competing Use is
+permitted, while competing uses are not. See LICENSE for the full terms.
+
+Related notices
+---------------
+- PATENTS: patent notice (no ownership claim; legal review required)
+- TRADEMARKS: trademark notice (no ownership claim; legal review required)
+- THIRD-PARTY-NOTICES: third-party license texts (none bundled today)
 
 Build notes
 -----------
 The hidden .wflow/ directory in this package holds runtime support files that
 are build artifacts produced from the project source tree at packaging time.
-They are distributed under the same Apache License, Version 2.0. Comments are
-stripped or rewritten during packaging; executable code is unchanged. The
-source path, source digest and packaged digest of every generated file are
-recorded in manifest.json (sourceHashes).
+They are distributed under the same FSL-1.1-MIT terms. Comments are stripped
+or rewritten during packaging; executable code is unchanged. The source path,
+source digest and packaged digest of every generated file are recorded in
+manifest.json (sourceHashes).
 
 lib/adapters/otel.js is reference-only: it shapes trace/eval metadata for a
 harness, imports no OpenTelemetry package, exports nothing over the network and

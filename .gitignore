@@ -1,0 +1,19 @@
+# Dependencies and local installs
+node_modules/
+package-lock.json
+
+# Runtime artifacts produced by the CLI (written under --root)
+.task-preflight/
+task.json
+.wflow/data/four-symbol/
+
+# Local keys and logs
+*.pem
+.ci-key.pem*
+*.log
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

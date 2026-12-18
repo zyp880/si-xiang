@@ -2,7 +2,7 @@
   "name": "si-xiang",
   "version": "1.4.0",
   "description": "Decision Proof Chain (决策凭证链) — decision, execution, artifact and signoff evidence with an Ed25519-signed delivery bundle.",
-  "license": "Apache-2.0",
+  "license": "FSL-1.1-MIT",
   "type": "commonjs",
   "bin": {
     "decision-proof": "bin/preflight.js",
@@ -16,7 +16,6 @@
     "lib",
     "schema",
     "stage-b",
-    "ci",
     "policy.json",
     "examples",
     "docs",
@@ -32,7 +31,17 @@
     "manifest.json",
     "DECOUPLING.json",
     "LICENSE",
-    "NOTICE"
+    "NOTICE",
+    "PATENTS",
+    "TRADEMARKS",
+    "THIRD-PARTY-NOTICES",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "AGENTS.md",
+    ".gitattributes",
+    ".gitignore"
   ],
   "scripts": {
     "test": "node scripts/test.js",

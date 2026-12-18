@@ -1,0 +1,4 @@
+# Text files are normalized to LF on every platform so a checkout is
+# byte-identical regardless of the host autocrlf setting. Binaries are
+# auto-detected and left untouched.
+* text=auto eol=lf

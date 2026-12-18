@@ -6,7 +6,7 @@
 
 | # | 检查 | 谁 | 状态 |
 |:--:|:--|:--|:--|
-| 1 | 许可证存在且正确（免费内核 Apache-2.0） | 工程 | 就绪 |
+| 1 | 许可证存在且正确 —— `FSL-1.1-MIT`（Functional Source License v1.1，MIT Future License）；LICENSE、NOTICE、package.json 与 directory 草稿一致 | 工程 | 就绪 |
 | 2 | 包名可用且与入口一致 | 工程 | 就绪（发布时再确认） |
 | 3 | 没有阻塞 issue | 工程 | 就绪 |
 | 4 | 对外措辞与仓库词汇一致 | 工程 | 就绪 |
@@ -20,7 +20,14 @@
 | 12 | Ed25519 生成/签名/验签往返通过 | 工程 | 就绪 |
 | 13 | 包里没有私钥或完整执行日志 | 工程 | 就绪（扫描 tarball） |
 | 14 | 包里没有内部账本（任务跟踪、时间账本）、缺陷库、评分规则或治理工具 | 工程 | 就绪（扫描 tarball） |
+| 15 | 法律元数据完整且无未解占位：NOTICE 载明产品、规范仓库、许可证、许可证标识、版权持有者、版权年份，以及每个已发布版本的 `First public availability date for v<版本>: <YYYY-MM-DD>` 一行；PATENTS、TRADEMARKS、THIRD-PARTY-NOTICES 在位；PATENTS 与 TRADEMARKS 带 "Legal review required" 声明 | **工程 + 人** | **待办**（v1.4.0 日期在发布前为 `PENDING`） |
+| 16 | 社区与仓库文件在位：CODE_OF_CONDUCT.md（带机读字段 `Report contact:` —— 受监控的保密邮箱，与 `Responders:` —— 至少两个名字、逗号分隔；公开发布前填写）、CONTRIBUTING.md（贡献者权利、入站条款、许可声明）、SECURITY.md（私密漏洞报告渠道）、AGENTS.md、CHANGELOG.md、.gitattributes、.gitignore、.github/workflows/ci.yml（action 按 commit SHA 钉死）、.github/PULL_REQUEST_TEMPLATE.md、.github/dependabot.yml | 工程 | 就绪（行为准则联系人与响应人名单：**待人工提供**） |
+| 17 | 公开文档完整：docs/ 下有 INSTALL、UPGRADING、ROLLBACK、UNINSTALL、TROUBLESHOOTING、SUPPLY-CHAIN、QUICKSTART、BOUNDARY、EVIDENCE、SECURITY、THREAT-MODEL、RELEASE-GATE；docs/zh/ 有对应中文版；README 中英文均列出；所有链接可解析 | 工程 | 就绪 |
+| 18 | 脱耦经机器验证：DECOUPLING.json 报告 `decoupled: true` 且打包文件的文本面/注释面/耦合面命中为空；打包文件不引用打包工程或项目目录路径 | 工程 | 就绪（构建期扫描） |
+| 19 | 机检发布门禁 `open-release-gate` 在打包目录上通过（机检第 1、13–18 项） | 工程 | 就绪 |
 
-第 7、8 项签核之前不得发布。绿色构建不等于发布。
+第 7、8、15 项签核之前，且第 16 项填入真实的准则联系人与响应人名单之前，不得发布。绿色构建不等于发布。
+
+发布门禁是阻断性门禁：任一项不通过即驳回；唯一例外是发布负责人书面裁决并登记在项目登记册中。
 
 决策记录是流程辅助，不是法律或合规意见。不要把它当这些来宣传。
