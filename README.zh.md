@@ -12,7 +12,7 @@
 这是免费内核：记录 schema、命令行入口、Claude / Codex / DSH 适配。身份、SSO、多租户服务、
 策略包和审计导出属于单独的企业件。
 
-- 版本：v1.4.0（见 [package.json](package.json) 与 [CHANGELOG.md](CHANGELOG.md)）。
+- 版本：v1.4.1（见 [package.json](package.json) 与 [CHANGELOG.md](CHANGELOG.md)）。
 - 许可证：Functional Source License, Version 1.1, MIT Future License（`FSL-1.1-MIT`）—— Fair Source。源码公开；允许内部使用、非商业教育与非商业研究、专业服务；不允许竞争性使用。每个版本在首次公开发布日期满两周年后转为 MIT 许可（该日期记在 [NOTICE](NOTICE)）。
 - 边界：辅助决策记录，**不是**法律或合规意见。
 - 不联网；记录只写到你指定的目录。
@@ -138,7 +138,7 @@ node bin/preflight.js --reject issue-123 --by bob --reason "contract changed"
 ~~~
 
 --check 校验记录 schema、内容哈希、卡片链接、状态、审批/确认证据；--run 会额外执行
-verification.command，只对可信记录使用。这个检查不依赖内部"窗号"机制，所以普通 taskId 也能用。
+verification.command，只对可信记录使用。这个检查不依赖内部"窗口"机制，所以普通 taskId 也能用。
 
 记录原子写入 .task-preflight/<taskId>.json；每次写入追加一行到
 .task-preflight/history/<taskId>.jsonl（revision、contentHash、previousHash）。如果已有记录的

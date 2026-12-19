@@ -1,10 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "_what": "任务尺度判定模型（SV）· 结构化状态分类判定卡的 schema（P268 · T1）。工件落 `.wflow/data/four-symbol/<taskId>.json`。",
-  "_whyNotInCardDir": "★ 本文件**刻意不放在** `.wflow/data/four-symbol/` 里：`gate-pending-probes.js::probeFourSymbolCards` 的扳机语义是「该目录下 ≥1 个 .json」。schema 若进卡目录，**建 schema 的那一刻扳机就转真** ⇒ `gate-pending-probes.test.js` 的方向律（GENUINELY-BLOCKED ⇒ 扳机须为假）当场判红。卡目录只放卡。",
-  "_settledBy": "设计档 §5.3（字段）、§5.2（合法组合表）、§6.1（判定树）；计划档 T1。",
   "currentVersion": "1.1",
-  "_currentVersion": "★ 090278（P548 + 机制老化「历史卡与 schema 演进」）：卡**声明它写时的规则版本**，按版本分档的规则只作用于 currentVersion 的卡 ⇒ 收紧不追溯历史卡。★ 090295 · D-20（R-090295-01）：默认 profile 已翻 2.0（见 defaultProfile）；currentVersion 保留 1.1 表示「1.x 规则族的当前小版本」，版本门禁按 acceptedVersions（1.1/2.0 双轨）判定。",
   "required": [
     "schemaVersion",
     "taskId",
@@ -25,7 +21,7 @@
         "1.0",
         "1.1"
       ],
-      "description": "卡的规则版本。1.0 = 090277 及以前；1.1 = 090278 起（新增「gates.*=unknown ⇒ 须列入 humanJudged」）。按版本分档的规则只作用于 currentVersion 的卡。"
+      "description": "卡的规则版本。1.0 及以前；1.1 起（新增「gates.*=unknown ⇒ 须列入 humanJudged」）。按版本分档的规则只作用于 currentVersion 的卡。"
     },
     "taskId": {
       "type": "string",
@@ -57,7 +53,7 @@
         "D1+D3",
         "D2+D3"
       ],
-      "description": "委派档。D3 是修饰符，可与 D1/D2 叠加（设计档 §5.1 约定 2）。"
+      "description": "委派档。D3 是修饰符，可与 D1/D2 叠加（设计文档 §5.1 约定 2）。"
     },
     "budget": {
       "type": "object",
@@ -76,7 +72,7 @@
           "min": 1
         }
       },
-      "description": "速度不是档位，是预算（设计档 §5.1 约定 1）。"
+      "description": "速度不是档位，是预算（设计文档 §5.1 约定 1）。"
     },
     "gates": {
       "type": "object",
@@ -112,7 +108,7 @@
           ]
         }
       },
-      "description": "三闸（设计档 §6.2）。unknown 是「没判」，不得与 yes/no 同形。"
+      "description": "三闸（设计文档 §6.2）。unknown 是「没判」，不得与 yes/no 同形。"
     },
     "blastRadius": {
       "type": "integer",
@@ -147,8 +143,8 @@
     },
     "reviewBy": {
       "type": "string",
-      "pattern": "^【复查:[^:】]+:[0-9]{5,6}】$",
-      "description": "人判字段的到期戳。humanJudged 非空时必填。窗号 5-6 位：历史戳沿用 5 位（窗号去前导 0），真实窗号是 6 位（如 090276）—— 两种都收（090277 清风细雨批准）。"
+      "pattern": "^【到期复查:[^:】]+:[0-9]{5,6}】$",
+      "description": "人判字段的到期戳。humanJudged 非空时必填。窗口标识 5-6 位：历史戳沿用 5 位，现行 6 位 —— 两种都收。"
     },
     "humanJudged": {
       "type": "array",
@@ -162,7 +158,7 @@
         "blastRadius",
         "deltaF"
       ],
-      "description": "由人判定的字段路径。非空 ⇒ reviewBy 必填（设计档 §7 纪律）。"
+      "description": "由人判定的字段路径。非空 ⇒ reviewBy 必填（设计文档 §7 纪律）。"
     },
     "rationale": {
       "type": "string",
@@ -170,7 +166,7 @@
     },
     "deltaF": {
       "type": "number",
-      "description": "14号 E4 自由能估计。>= 0 ⇒ 降档。不可机判 ⇒ **一旦出现就必须列入 humanJudged 并带 reviewBy**（090277 起由 humanJudgedRequiredFor 真判）。"
+      "description": "14号 E4 自由能估计。>= 0 ⇒ 降档。不可机判 ⇒ **一旦出现就必须列入 humanJudged 并带 reviewBy**（由 humanJudgedRequiredFor 真判）。"
     },
     "notes": {
       "type": "string",
@@ -181,10 +177,8 @@
     "1.1",
     "2.0"
   ],
-  "_acceptedVersions": "★ 090294（T7）：双轨期开窗卡的合法版本集合。verify 的「开窗卡须 currentVersion」收紧为「须在 acceptedVersions 内」——1.0 仍被拒（不放宽），2.0 在 T7–T13 试点期合法。默认产出版本仍由 currentVersion 决定（1.1），翻默认另裁。",
   "versions": {
     "2.0": {
-      "_what": "状态分类 2.0 契约卡（设计 §15.4/§15.5）。本块是唯一机读口径；公共字段经 inherit 引用 1.1 定义，不复制（单一真源）。",
       "inherit": [
         "taskId",
         "task",
@@ -615,17 +609,14 @@
     }
   },
   "defaults": {
-    "d": "D0",
-    "_note": "默认档只在 delegate() 侧生效；卡里缺 d 一律判红（未填 ≠ 默认值）。"
+    "d": "D0"
   },
   "humanOverrideSymbols": [
     "S4"
   ],
-  "_humanJudgedRequiredFor": "★ 090277：这些字段「出现即为人判」⇒ 必须在 humanJudged 中声明，否则判红（设计档 §7：不可机判字段须带到期戳）。此前只是 description 里的一句话，代码从不判 —— 文档承诺与实现分叉。",
   "humanJudgedRequiredFor": [
     "deltaF"
   ],
-  "_minDelegation": "★ 090277：每个状态分类的**最低合法档**（设计档 §5.2「S2/S3 不得落 D0」的机器面）。此前硬编码在 task-scale.js::FLOOR ⇒ 与 legalBySymbol 构成**两份真源**：只改组合表时两处会说相反的话且无人报错。现移到 schema（唯一真源），缺该字段 ⇒ delegate 判 INVALID（不猜默认档）。",
   "minDelegation": {
     "S1": "D0",
     "S2": "D1",
@@ -666,12 +657,6 @@
       "D2+D3": "illegal"
     }
   },
-  "_legalLegend": {
-    "ok": "合法",
-    "conditional": "合法但须 rationale（设计档 §5.2 的 △）",
-    "illegal": "非法 ⇒ 降档或阻断，不评分"
-  },
-  "_humanJudgedRequiredWhen": "★ 090278（P548 · 清风细雨本窗批准）：schema 的 gates 文案逐字写着「unknown 是「没判」，不得与 yes/no 同形」，但此前只是文案 —— 卡上写 unknown 与「人判过这是 unknown」在机器面完全同形（正是 deltaF 在 090277 之前的形态）。现改为：取值命中 ⇒ 必须列入 humanJudged 并带 reviewBy。**只作用于 currentVersion 的卡**（历史卡不追溯）。",
   "humanJudgedRequiredWhen": [
     {
       "path": "gates.rawSource",

@@ -66,7 +66,7 @@ node <技能目录>/bin/preflight.js --check --task example-known --run
 ~~~
 
 --check 校验记录 schema、内容哈希、卡片链接、状态、审批/确认证据。--run 会额外执行
-verification.command；只对可信记录使用。检查不依赖内部窗号机制，普通 taskId 也能用。
+verification.command；只对可信记录使用。检查不依赖内部窗口机制，普通 taskId 也能用。
 
 ## 6. 批准 pending 记录
 

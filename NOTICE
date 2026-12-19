@@ -1,4 +1,4 @@
-si-xiang v1.4.0 Notice
+si-xiang v1.4.1 Notice
 
 Product
 -------
@@ -28,6 +28,10 @@ First public availability date for v1.4.0
 -----------------------------------------
 2026-12-18
 
+First public availability date for v1.4.1
+-----------------------------------------
+2026-12-19
+
 Future license
 --------------
 The Software is licensed under the Functional Source License, Version 1.1,
@@ -53,10 +57,10 @@ Build notes
 -----------
 The hidden .wflow/ directory in this package holds runtime support files that
 are build artifacts produced from the project source tree at packaging time.
-They are distributed under the same FSL-1.1-MIT terms. Comments are stripped
-or rewritten during packaging; executable code is unchanged. The source path,
-source digest and packaged digest of every generated file are recorded in
-manifest.json (sourceHashes).
+They are distributed under the same FSL-1.1-MIT terms. Comments are removed,
+string literals and schema identifiers are sanitized, and executable code
+structure is unchanged. The source path, source digest and packaged digest of
+every generated file are recorded in manifest.json (sourceHashes).
 
 lib/adapters/otel.js is reference-only: it shapes trace/eval metadata for a
 harness, imports no OpenTelemetry package, exports nothing over the network and

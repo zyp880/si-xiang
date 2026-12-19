@@ -4,7 +4,7 @@
   "name": "si-xiang",
   "displayName": "Decision Proof Chain",
   "kind": "skill",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "apiVersion": 1,
   "description": "Decision Proof Chain (决策凭证链) — decision, execution, artifact and signoff evidence with an Ed25519-signed delivery bundle.",
   "license": "FSL-1.1-MIT",
@@ -613,36 +613,36 @@
       "path": ".wflow/lib/four-symbol-run.js",
       "sourcePath": ".wflow/lib/four-symbol-run.js",
       "sourceSha256": "d119f25fe7fd01289da09278092904075b5254a44b32a0b0c57b9e97e541c1e8",
-      "packagedSha256": "44e872419a8075f667d0a6f3b3320646f1521b459431968bc158b82f00fdac8d",
-      "transform": "comments"
+      "packagedSha256": "6cc3ca4a5756741ed585fbab775911e30af60407492429cd21c98717735a3455",
+      "transform": "sanitized"
     },
     {
       "path": ".wflow/lib/four-symbol-card.js",
       "sourcePath": ".wflow/lib/four-symbol-card.js",
       "sourceSha256": "344e1d85282e60cfb43202b685ff348aeca8ddcc2a58f187b13907b49b1c682f",
-      "packagedSha256": "3c0df4145d15f7ad40817a951bbe2c4e9835de395bf1bc52c029ee1eeac83712",
-      "transform": "comments"
+      "packagedSha256": "c33bf941ab01f8f165715c9b7d8f1fc60b90caa2d45037c6951cbb23b0526ec8",
+      "transform": "sanitized"
     },
     {
       "path": ".wflow/lib/task-scale.js",
       "sourcePath": ".wflow/lib/task-scale.js",
       "sourceSha256": "78788826ba6ae4a095ab6af5796df6675f0852f8d698226e26c010c6a7d0340d",
-      "packagedSha256": "29b52e3df386a857ab2c4dbc9295711be8ebfcdaec3dca7a09bfd1cafaaaf962",
-      "transform": "comments"
+      "packagedSha256": "c1f452d6f4fa97624da0b04a28ff87fd8116471201ba1014d320ff88d51cae45",
+      "transform": "sanitized"
     },
     {
       "path": ".wflow/lib/approval-tier.js",
       "sourcePath": ".wflow/lib/approval-tier.js",
       "sourceSha256": "586725b248583f0c60dbc900aa65472012edcaf8ea6e83915a879c759c1152b2",
-      "packagedSha256": "3d4272623c8df4a334b1820554cef4032755d12f3f1a545a5ec35c441bb39042",
-      "transform": "comments"
+      "packagedSha256": "11308bc1568ab35de75d2a054c40ac25ffa5872c2c3c4b5b2b3f4b9e608d5858",
+      "transform": "sanitized"
     },
     {
       "path": ".wflow/data/four-symbol-schema.json",
       "sourcePath": ".wflow/data/four-symbol-schema.json",
       "sourceSha256": "14008d51066b4e3466755680c602d1b5a13408062b3872f156d449e2ee68f252",
-      "packagedSha256": "14008d51066b4e3466755680c602d1b5a13408062b3872f156d449e2ee68f252",
-      "transform": "comments"
+      "packagedSha256": "7b71f079b721f8cfc14b66d5b190d39aa7deb9947a379dacb8bd6a1e5c5e6a1a",
+      "transform": "sanitized"
     },
     {
       "path": ".gitattributes",
@@ -695,8 +695,8 @@
     {
       "path": "CHANGELOG.md",
       "sourcePath": "CHANGELOG.md",
-      "sourceSha256": "600ad4d77f8b880e671d9e0d6e37a2aa104a2ae0304ffc766428ec4b0251ebf9",
-      "packagedSha256": "600ad4d77f8b880e671d9e0d6e37a2aa104a2ae0304ffc766428ec4b0251ebf9"
+      "sourceSha256": "f58003530992491f1076ca352978bc764563941adb4926033a99962d1bf95839",
+      "packagedSha256": "f58003530992491f1076ca352978bc764563941adb4926033a99962d1bf95839"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -749,8 +749,8 @@
     {
       "path": "docs/RELEASE-GATE.md",
       "sourcePath": "docs/RELEASE-GATE.md",
-      "sourceSha256": "a89ce01ac76ea42b24dcb5cf8eb5fd58e9973558cb0503abba619df97c0064fe",
-      "packagedSha256": "a89ce01ac76ea42b24dcb5cf8eb5fd58e9973558cb0503abba619df97c0064fe"
+      "sourceSha256": "e75e5b65478f7963107119383b07aee6b25f116e3796ed59484998f94d2611bb",
+      "packagedSha256": "e75e5b65478f7963107119383b07aee6b25f116e3796ed59484998f94d2611bb"
     },
     {
       "path": "docs/ROLLBACK.md",
@@ -797,8 +797,8 @@
     {
       "path": "docs/zh/BOUNDARY.md",
       "sourcePath": "docs/zh/BOUNDARY.md",
-      "sourceSha256": "5e995fd57af1e437bbf6fa93fa66c5bb82eba95a11bb38d24e672819bcc28f89",
-      "packagedSha256": "5e995fd57af1e437bbf6fa93fa66c5bb82eba95a11bb38d24e672819bcc28f89"
+      "sourceSha256": "788450f9f3c9daf4ba938ba74bf75122036e0f019ac33e7bb2880217a0004a7b",
+      "packagedSha256": "788450f9f3c9daf4ba938ba74bf75122036e0f019ac33e7bb2880217a0004a7b"
     },
     {
       "path": "docs/zh/EVIDENCE.md",
@@ -815,14 +815,14 @@
     {
       "path": "docs/zh/QUICKSTART.md",
       "sourcePath": "docs/zh/QUICKSTART.md",
-      "sourceSha256": "9bf6efc4b11849c94a9a73a93de2c00c12ab020c6af470d9488f0edfe6a835e7",
-      "packagedSha256": "9bf6efc4b11849c94a9a73a93de2c00c12ab020c6af470d9488f0edfe6a835e7"
+      "sourceSha256": "971a4e5efe3b6c6d51f194fdfe021a7ba8fd5d50eab57dcbd22423c03df961de",
+      "packagedSha256": "971a4e5efe3b6c6d51f194fdfe021a7ba8fd5d50eab57dcbd22423c03df961de"
     },
     {
       "path": "docs/zh/RELEASE-GATE.md",
       "sourcePath": "docs/zh/RELEASE-GATE.md",
-      "sourceSha256": "d5f060472080e8508712d3566dd080814e54cf0c0dcbc8aa80ef7f08d678022c",
-      "packagedSha256": "d5f060472080e8508712d3566dd080814e54cf0c0dcbc8aa80ef7f08d678022c"
+      "sourceSha256": "f1f2d2bc6a1a32e4db660613081be14b09c19efbd0dc7500232a1e636ef625e0",
+      "packagedSha256": "f1f2d2bc6a1a32e4db660613081be14b09c19efbd0dc7500232a1e636ef625e0"
     },
     {
       "path": "docs/zh/ROLLBACK.md",
@@ -905,8 +905,8 @@
     {
       "path": "lib/evidence.js",
       "sourcePath": "lib/evidence.js",
-      "sourceSha256": "e38891b4194f993d4ae5372304f49eff4b6ccc18385418736f9302551a85f344",
-      "packagedSha256": "e38891b4194f993d4ae5372304f49eff4b6ccc18385418736f9302551a85f344"
+      "sourceSha256": "e1e1f231502e95fdcd2ef1ed74edad95a5784421dd77c0943de44858b05b20e2",
+      "packagedSha256": "e1e1f231502e95fdcd2ef1ed74edad95a5784421dd77c0943de44858b05b20e2"
     },
     {
       "path": "lib/external.js",
@@ -959,14 +959,14 @@
     {
       "path": "NOTICE",
       "sourcePath": "NOTICE",
-      "sourceSha256": "949f8ac0988c43ce9a8bede94d96d10ce20bc16921853566c29cd14fdfb86fc8",
-      "packagedSha256": "949f8ac0988c43ce9a8bede94d96d10ce20bc16921853566c29cd14fdfb86fc8"
+      "sourceSha256": "ac7c7747e286ad12ae666013bf692b93c05d9dfe208dde39803b53821036b71e",
+      "packagedSha256": "ac7c7747e286ad12ae666013bf692b93c05d9dfe208dde39803b53821036b71e"
     },
     {
       "path": "package.json",
       "sourcePath": "package.json",
-      "sourceSha256": "c5f7becbcc509c8d5ed5ac4f64352a1eb8fb0691a30743567d6ff85244c890bc",
-      "packagedSha256": "c5f7becbcc509c8d5ed5ac4f64352a1eb8fb0691a30743567d6ff85244c890bc"
+      "sourceSha256": "6b4bdc1dccdbb83d276615a97f8b6a914ad608191dda57c77db2b3aec93883c8",
+      "packagedSha256": "6b4bdc1dccdbb83d276615a97f8b6a914ad608191dda57c77db2b3aec93883c8"
     },
     {
       "path": "PATENTS",
@@ -983,14 +983,14 @@
     {
       "path": "README.md",
       "sourcePath": "README.md",
-      "sourceSha256": "7fd5c344dc627011e513bf38663ec745ff13ca3c15a2c92d980d2ff5f5d2b9ec",
-      "packagedSha256": "7fd5c344dc627011e513bf38663ec745ff13ca3c15a2c92d980d2ff5f5d2b9ec"
+      "sourceSha256": "ce718fad7fd7aa9be712fef5891da3de7ef0ffa530a94968f873699ea83c3378",
+      "packagedSha256": "ce718fad7fd7aa9be712fef5891da3de7ef0ffa530a94968f873699ea83c3378"
     },
     {
       "path": "README.zh.md",
       "sourcePath": "README.zh.md",
-      "sourceSha256": "51b26f7a8088edeab19add8e43ef6d1584fe74138dbaf627204e564dc4f67282",
-      "packagedSha256": "51b26f7a8088edeab19add8e43ef6d1584fe74138dbaf627204e564dc4f67282"
+      "sourceSha256": "13208e8ac5cd8964f12bd1343dc4a89b6d7a7f5e3887fa3437fb7540e85deb73",
+      "packagedSha256": "13208e8ac5cd8964f12bd1343dc4a89b6d7a7f5e3887fa3437fb7540e85deb73"
     },
     {
       "path": "schema/decision-record-1.1.schema.json",
@@ -1067,8 +1067,8 @@
     {
       "path": "SKILL.zh.md",
       "sourcePath": "SKILL.zh.md",
-      "sourceSha256": "25d42d1bef7ff976324e2379a7dd01e466e8223dc1960ac9366a4adc7e659c22",
-      "packagedSha256": "25d42d1bef7ff976324e2379a7dd01e466e8223dc1960ac9366a4adc7e659c22"
+      "sourceSha256": "caf35365ac970941481c6c53040e9c94d57b0db8cc905810c84f170b7b4a9897",
+      "packagedSha256": "caf35365ac970941481c6c53040e9c94d57b0db8cc905810c84f170b7b4a9897"
     },
     {
       "path": "stage-b/ONBOARDING.md",
@@ -1305,5 +1305,5 @@
     "noSecondLedger": "Records are written only under --root/.task-preflight/ and --root/.wflow/data/four-symbol/; the package directory is read-only.",
     "honestBoundary": "Checks record hashes, approval completeness, the local history chain, reviewBy expiry and timing order; it does not prove the approval happened in the real world, and the local chain is not an external transparency log."
   },
-  "maintenance": "Runtime files are build artifacts copied from the repository; comments are sanitized, code is byte-identical. Rebuild after changing the source."
+  "maintenance": "Runtime files are build artifacts derived from the repository source; comments are removed, string literals and schema identifiers are sanitized, and code structure is preserved. Rebuild after changing the source."
 }

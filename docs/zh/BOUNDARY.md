@@ -64,7 +64,7 @@ state、confidence、approval 是人的判断。工具只检查"写了、格式�
 - 需要人工确认的记录有 decidedBy；
 - 可选：verification.command 退出 0（--run）。
 
-它不校验 state、confidence、risk、approval 在语义上是否正确，也不替代企业运行时的内部窗号门禁。
+它不校验 state、confidence、risk、approval 在语义上是否正确，也不替代企业运行时的内部窗口门禁。
 
 ## 证据层
 

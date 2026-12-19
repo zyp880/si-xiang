@@ -1,6 +1,6 @@
 {
   "name": "si-xiang",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Decision Proof Chain (决策凭证链) — decision, execution, artifact and signoff evidence with an Ed25519-signed delivery bundle.",
   "license": "FSL-1.1-MIT",
   "type": "commonjs",

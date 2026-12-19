@@ -2,6 +2,16 @@
 
 All notable public changes to si-xiang are documented in this file.
 
+## v1.4.1 (public release 2026-12-19)
+
+Sanitized repackaging release (first public availability date: 2026-12-19; see NOTICE).
+No functional changes. The hidden `.wflow/` runtime copies shipped in the package
+no longer contain comments or internal identifiers: comments are removed, string
+literals are rewritten to public wording, and the runtime schema drops internal
+annotation keys. The packaging audit file (`DECOUPLING.json`) records a calendar
+date and uses a neutral key name. This release replaces the v1.4.0 package
+artifacts; v1.4.0 keeps its own first public availability date.
+
 ## v1.4.0 (public release 2026-12-18)
 
 First public release (first public availability date: 2026-12-18; see NOTICE).

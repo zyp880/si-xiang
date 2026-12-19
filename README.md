@@ -13,7 +13,7 @@ This is the free core: the record schema, the command-line entry, and the Claude
 adapters. Identity, SSO, multi-tenant servers, policy packs and audit export are separate
 enterprise pieces.
 
-- Version: v1.4.0 (see [package.json](package.json) and [CHANGELOG.md](CHANGELOG.md)).
+- Version: v1.4.1 (see [package.json](package.json) and [CHANGELOG.md](CHANGELOG.md)).
 - License: Functional Source License, Version 1.1, MIT Future License
   (`FSL-1.1-MIT`) — Fair Source. Source is public; internal use, non-commercial
   education and research, and professional services are permitted; competing

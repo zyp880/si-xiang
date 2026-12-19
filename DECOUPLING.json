@@ -2,12 +2,12 @@
   "id": "si-xiang",
   "license": "FSL-1.1-MIT",
   "layer": "L0",
-  "generatedAt": "090313",
+  "generatedAt": "2026-12-19",
   "packaging": "runnable（产品源树 + 包内运行时副本 + 包内入口）",
   "publicSurfaceHits": [],
   "commentHits": [],
   "codeStringHits": [],
-  "lingjingCouplingHits": [],
+  "layoutCouplingHits": [],
   "decoupled": true,
-  "note": "人读面（md/json）、运行时注释、运行时代码字符串与内部布局耦合扫描（全文本面）均须 0 命中；codeStringHits / lingjingCouplingHits 单列以便审计者复核，任一非空 ⇒ 未达可公开线。"
+  "note": "全文面扫描（人读面 + 运行时副本含注释与字符串 + 内部布局引用）须 0 命中；codeStringHits / layoutCouplingHits 单列便于复核，任一非空即未达可公开线。"
 }

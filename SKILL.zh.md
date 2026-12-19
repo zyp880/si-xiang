@@ -116,7 +116,7 @@ node <技能目录>/bin/preflight.js --reject issue-123 --by bob --reason "契�
 ~~~
 
 --check 校验 schema、内容哈希、卡片链接、状态、审批/确认证据；--run 会真的执行
-verification.command，只对可信记录使用。检查不依赖内部"窗号"机制。
+verification.command，只对可信记录使用。检查不依赖内部"窗口"机制。
 
 ## 对账：说好的 vs 实际发生的
 
